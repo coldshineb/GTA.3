@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_google_play_services_enable_button">Aktivieren</string>
+    <string name="common_google_play_services_enable_text">%1$s funktioniert erst nach der Aktivierung der Google Play-Dienste.</string>
+    <string name="common_google_play_services_enable_title">Google Play-Dienste aktivieren</string>
+    <string name="common_google_play_services_install_button">Installieren</string>
+    <string name="common_google_play_services_install_text">Zur Nutzung von %1$s sind die Google Play-Dienste erforderlich, die auf deinem Gerät nicht installiert sind.</string>
+    <string name="common_google_play_services_install_title">Google Play-Dienste installieren</string>
+    <string name="common_google_play_services_notification_channel_name">Verfügbarkeit von Google Play-Diensten</string>
+    <string name="common_google_play_services_notification_ticker">Fehler bei Zugriff auf Google Play-Dienste</string>
+    <string name="common_google_play_services_unknown_issue">%1$s hat Probleme mit Google Play-Diensten. Bitte versuche es noch einmal.</string>
+    <string name="common_google_play_services_unsupported_text">Zur Nutzung von %1$s sind Google Play-Dienste erforderlich, die auf deinem Gerät nicht unterstützt werden.</string>
+    <string name="common_google_play_services_update_button">Aktualisieren</string>
+    <string name="common_google_play_services_update_text">%1$s wird nur ausgeführt, wenn du die Google Play-Dienste aktualisierst.</string>
+    <string name="common_google_play_services_update_title">Google Play-Dienste aktualisieren</string>
+    <string name="common_google_play_services_updating_text">Zur Nutzung von %1$s sind Google Play-Dienste erforderlich, die gerade aktualisiert werden.</string>
+    <string name="common_google_play_services_wear_update_text">Eine neue Version der Google Play-Dienste wird benötigt. Diese wird in Kürze automatisch aktualisiert.</string>
+    <string name="common_open_on_phone">Auf Smartphone öffnen</string>
+    <string name="common_signin_button_text">Anmelden</string>
+    <string name="common_signin_button_text_long">Über Google anmelden</string>
+    <string name="fcm_fallback_notification_channel_label">Sonstiges</string>
+    <string name="s1">Bild speichern</string>
+    <string name="s2">Der Werbeanzeige erlauben, das Bild in der Bildergalerie zu speichern?</string>
+    <string name="s3">Zustimmen</string>
+    <string name="s4">Ablehnen</string>
+    <string name="s5">Kalendertermin erstellen</string>
+    <string name="s6">Der Werbeanzeige erlauben, einen Kalendertermin zu erstellen?</string>
+    <string name="s7">Testanzeige</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="ACCEPT_EULA_BUTTON">Annehmen</string>
+    <string name="ADDITIONAL_DATA_NEEDED">Sie müssen zusätzliche Dateien aus dem Internet herunterladen, um dieses Spiel zu starten.</string>
+    <string name="APPLICATION_EXITING_TEXT">Anwendung wird nun beendet.</string>
+    <string name="AUDIO_EXTRACTION_ERROR_MESSAGE">"There was a fatal error extracting the audio.
+Make sure you have enough memory on"</string>
+    <string name="CANCEL_BUTTON">Abbrechen</string>
+    <string name="CANNOT_DOWNLOAD_LL_DATA">Autorisierungsfehler beim Herunterladen der Daten. Stellen Sie sicher, dass Datum und Uhrzeit auf Ihrem Gerät korrekt eingestellt sind.</string>
+    <string name="CANNOT_WRITE_DATA">Fehler beim Schreiben der Daten. Stellen Sie sicher, dass entweder der interne Speicher oder die SD-Karte verfügbar ist.</string>
+    <string name="DATA_ACCESS_ERROR">Fehler beim Zugriff auf Daten</string>
+    <string name="DATA_ACCESS_ERROR_MESSAGE">"Zugriff auf das Verzeichnis, das die externen Dateien beinhaltet, fehlgeschlagen.
+Stellen Sie sicher, dass USB-Massenspeicher deaktiviert ist."</string>
+    <string name="DATA_INACCESSIBLE">Daten konnten nicht heruntergeladen werden. Stellen Sie bitte sicher, dass Sie über eine aktive Internetverbindung verfügen.</string>
+    <string name="DECLARE_EULA_BUTTON">Ablehnen</string>
+    <string name="DOWNLOADING_FILES_TEXT">Zusätzliche Dateien werden heruntergeladen</string>
+    <string name="DOWNLOAD_COMPLETE">Download abgeschlossen</string>
+    <string name="ESTIMATED_COMPLETION_TEXT">Geschätzte Dauer</string>
+    <string name="EULA1">Partner-Anforderungen: Bitte informiere dich vor dem Kauf dieser Software über die Nutzungsbedingungen dieser Website.</string>
+    <string name="EULA2">Die Verwendung dieser Software unterliegt den Lizenzbedingungen unter www.rockstargames.com/eula. Für einen nichtübertragbaren Zugang zu speziellen Features wie exklusiven, freischaltbaren, herunterladbaren Inhalten oder Online-Inhalten, Diensten oder Funktionen sind möglicherweise die einmalige Eingabe einer Seriennummer, zusätzliche Gebühren und/oder Online-Registrierungen (ab 13 Jahren) nötig. Spezielle Features erfordern möglicherweise einen Internet-Anschluss, sind möglicherweise nicht für alle Benutzer verfügbar und können mit einer Frist von 30 Tagen eingestellt, verändert oder unter anderen Bedingungen angeboten werden.</string>
+    <string name="EULA3">Die Inhalte dieses Videospiels sind frei erfunden. Es soll keine tatsächlich lebende Person, Firma oder Organisation dargestellt werden. Es ist nicht die Absicht der Hersteller und Publisher dieses Videospiels, das in diesem Spiel gezeigte Verhalten gutzuheißen, zu entschuldigen oder zu fördern. Unerlaubtes Kopieren, Dekompilieren, Übertragen, öffentliches Vorführen, Verleih, Vermietung oder Umgehen des Kopierschutzes sind strengstens untersagt.</string>
+    <string name="EULA4">© 2000-2011 Rockstar Games, Inc. Rockstar Games, Grand Theft Auto und die R*-Marken und -Logos sind Warenzeichen und/oder eingetragene Warenzeichen von Take-Two Interactive Software, Inc. in den USA und/oder anderen Ländern.</string>
+    <string name="EXIT_BUTTON">Verlassen</string>
+    <string name="EXPANDING_AUDIO_FILES">Audiodateien werden entpackt, bitte warten...</string>
+    <string name="FATAL_AUDIO_EXTRACTION">Error Extracting Audio.</string>
+    <string name="FILES_TEXT">Dateien</string>
+    <string name="LICENSE_ERROR">Lizenz konnte nicht bestätigt werden</string>
+    <string name="LICENSE_ERROR_MESSAGE">Es konnte nicht bestätigt werden, dass Sie eine gültige Lizenz für diese Anwendung besitzen. Bitte wenden Sie sich an den Kundendienst, um weitere Informationen zu erhalten. Die Anwendung wird nun beendet.</string>
+    <string name="LOADING_MESSAGE">Laden. Bitte warten...</string>
+    <string name="MINUTES_TEXT">Minuten</string>
+    <string name="NEXT_BUTTON">Weiter</string>
+    <string name="PLEASE_WAIT_TEXT">Bitte warten...</string>
+    <string name="RETURN_TEXT">Läuft - Zurück zum Spiel?</string>
+    <string name="SECONDS_TEXT">Sekunden</string>
+    <string name="app_name">GTA III 10-YEAR ANNIVERSARY</string>
+    <string name="xperiaplayoptimized_content">true</string>
+</resources>

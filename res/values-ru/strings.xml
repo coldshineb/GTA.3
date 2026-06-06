@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_google_play_services_enable_button">Включить</string>
+    <string name="common_google_play_services_enable_text">Для работы приложения \"%1$s\" требуется включить сервисы Google Play.</string>
+    <string name="common_google_play_services_enable_title">Включите сервисы Google Play</string>
+    <string name="common_google_play_services_install_button">Установить</string>
+    <string name="common_google_play_services_install_text">Для работы приложения \"%1$s\" требуется установить сервисы Google Play.</string>
+    <string name="common_google_play_services_install_title">Установите сервисы Google Play</string>
+    <string name="common_google_play_services_notification_channel_name">Доступность сервисов Google Play</string>
+    <string name="common_google_play_services_notification_ticker">Ошибка сервисов Google Play</string>
+    <string name="common_google_play_services_unknown_issue">Приложению \"%1$s\" не удается подключиться к сервисам Google Play. Повторите попытку.</string>
+    <string name="common_google_play_services_unsupported_text">Для работы с приложением \"%1$s\" требуются сервисы Google Play. Они не поддерживаются на вашем устройстве.</string>
+    <string name="common_google_play_services_update_button">Обновить</string>
+    <string name="common_google_play_services_update_text">Чтобы запустить приложение \"%1$s\", обновите сервисы Google Play.</string>
+    <string name="common_google_play_services_update_title">Обновите сервисы Google Play</string>
+    <string name="common_google_play_services_updating_text">Сервисы Google Play, необходимые для работы приложения \"%1$s\", в настоящий момент обновляются.</string>
+    <string name="common_google_play_services_wear_update_text">Версия сервисов Google Play устарела. Они автоматически обновятся в ближайшее время.</string>
+    <string name="common_open_on_phone">Открыть на телефоне</string>
+    <string name="common_signin_button_text">Войти</string>
+    <string name="common_signin_button_text_long">Войти через аккаунт Google</string>
+    <string name="fcm_fallback_notification_channel_label">Другое</string>
+    <string name="s1">Сохранить изображение</string>
+    <string name="s2">Разрешить объявлению сохранить изображение в галерее?</string>
+    <string name="s3">Разрешить</string>
+    <string name="s4">Отклонить</string>
+    <string name="s5">Создать мероприятие</string>
+    <string name="s6">Разрешить объявлению создать мероприятие в календаре?</string>
+    <string name="s7">Тестовое объявление</string>
+    <string name="status_bar_notification_info_overflow">>999</string>
+    <string name="ACCEPT_EULA_BUTTON">Принять</string>
+    <string name="ADDITIONAL_DATA_NEEDED">Для запуска игры необходимо загрузить дополнительные файлы через Интернет.</string>
+    <string name="APPLICATION_EXITING_TEXT">Приложение будет закрыто.</string>
+    <string name="AUDIO_EXTRACTION_ERROR_MESSAGE">"Произошла фатальная ошибка извлечения аудио.
+Убедитесь, что у вас достаточно памяти."</string>
+    <string name="CANCEL_BUTTON">Отмена</string>
+    <string name="CANNOT_DOWNLOAD_LL_DATA">Data download authorization error. Is the time on your device set correctly?</string>
+    <string name="CANNOT_WRITE_DATA">Data write error. Is the Internal Memory or SDCard available?</string>
+    <string name="DATA_ACCESS_ERROR">Ошибка доступа к данным</string>
+    <string name="DATA_ACCESS_ERROR_MESSAGE">"Невозможно получить доступ к каталогу с внешними файлами.
+Убедитесь, что USB доступ не включен"</string>
+    <string name="DATA_INACCESSIBLE">Не удалось загрузить данные! Пожалуйста, убедитесь, что у вас есть активное подключение к сети!</string>
+    <string name="DECLARE_EULA_BUTTON">Отклонить</string>
+    <string name="DOWNLOADING_FILES_TEXT">Загрузка дополнительных файлов</string>
+    <string name="DOWNLOAD_COMPLETE">Загрузка завершена</string>
+    <string name="ESTIMATED_COMPLETION_TEXT">Время до окончания</string>
+    <string name="EULA1">Partner Requirements: Please check the terms of service of this site before purchasing this software.</string>
+    <string name="EULA2">You must accept the license available online at rockstargames.com/eula. Non-transferable access to special features such as exclusive, unlockable, downloadable or online content, services, or functions may require single-use serial code, additional fee and/or online account registration (13+). Access to special features may require internet connection, may not be available to all users, and may, upon 30 days notice, be terminated, modified, or offered under different terms.</string>
+    <string name="EULA3">The content of this videogame is purely fictional, and is not intended to represent or depict any actual event, person, or entity. The makers and publishers of this videogame do not in any way endorse, condone or encourage engaging in any conduct depicted in this videogame. Unauthorized copying, reverse engineering, transmission, public performance, rental, pay for play, or circumvention of copy protection is strictly prohibited.</string>
+    <string name="EULA4">© 2000-2011 Rockstar Games, Inc. Rockstar Games, Grand Theft Auto, and the R* marks and logos are trademarks and/or registered trademarks of Take-Two Interactive Software, Inc. in the U.S.A. and/or foreign countries.</string>
+    <string name="EXIT_BUTTON">Выход</string>
+    <string name="EXPANDING_AUDIO_FILES">Расширение аудио файлов, пожалуйста, подождите...</string>
+    <string name="FATAL_AUDIO_EXTRACTION">Ошибка извлечения звука.</string>
+    <string name="FILES_TEXT">файлов</string>
+    <string name="LICENSE_ERROR">Невозможно подтвердить лицензию</string>
+    <string name="LICENSE_ERROR_MESSAGE">Не удалось найти действующую лицензию на это приложение. Пожалуйста, обратитесь в службу поддержки для получения дополнительной информации. Приложение будет закрыто.</string>
+    <string name="LOADING_MESSAGE">Загрузка. Пожалуйста, подождите...</string>
+    <string name="MINUTES_TEXT">мин</string>
+    <string name="NEXT_BUTTON">Далее</string>
+    <string name="PLEASE_WAIT_TEXT">Пожалуйста, подождите...</string>
+    <string name="RETURN_TEXT">Игра запущена - Вернуться в игру?</string>
+    <string name="SECONDS_TEXT">сек</string>
+    <string name="app_name">Grand Theft Auto III</string>
+    <string name="xperiaplayoptimized_content">true</string>
+</resources>
