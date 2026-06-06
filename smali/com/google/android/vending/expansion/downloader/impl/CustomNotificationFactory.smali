@@ -1,0 +1,36 @@
+.class public Lcom/google/android/vending/expansion/downloader/impl/CustomNotificationFactory;
+.super Ljava/lang/Object;
+.source "CustomNotificationFactory.java"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static createCustomNotification()Lcom/google/android/vending/expansion/downloader/impl/DownloadNotification$ICustomNotification;
+    .locals 2
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0xd
+
+    if-le v0, v1, :cond_0
+
+    new-instance v0, Lcom/google/android/vending/expansion/downloader/impl/V14CustomNotification;
+
+    invoke-direct {v0}, Lcom/google/android/vending/expansion/downloader/impl/V14CustomNotification;-><init>()V
+
+    return-object v0
+
+    :cond_0
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    invoke-direct {v0}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw v0
+.end method

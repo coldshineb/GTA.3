@@ -1,0 +1,32 @@
+version: 2.12.1
+apkFileName: com.rockstar.gta3-1.8-free-www.apksum.com.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 24
+  targetSdkVersion: 26
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 10
+  versionName: 1.8
+doNotCompress:
+- arsc
+- png
+- assets/TEXT/JapaneseNoBreak.txt
+- assets/TEXT/JapanesePunctuation.txt
+- assets/assetfile.txt
+- assets/audio1.txt
+- assets/audio2.txt
+- assets/audio3.txt
+- assets/audio4.txt
+- assets/audio5.txt
+- assets/data_etc.txt
+- assets/filelist.txt
+- assets/models_atc.txt
+- assets/models_dxt.txt
+- assets/models_pvr.txt
+- assets/models_rest.txt
+- assets/models_unc.txt
+- assets/txd/SPLASH1.PNG
