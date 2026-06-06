@@ -1,0 +1,9 @@
+models/fixedveh_dxt.dir
+models/fixedveh_dxt.img
+models/generic_DXT.txd
+models/gta3_dxt.dir
+models/gta3_dxt.img
+models/misc_DXT.txd
+models/oldveh_dxt.dir
+models/oldveh_dxt.img
+models/particle_DXT.txd

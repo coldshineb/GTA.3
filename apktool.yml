@@ -1,0 +1,21 @@
+version: 2.12.1
+apkFileName: GTA3 1.6.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 9
+  targetSdkVersion: 21
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 8
+  versionName: 1.6
+doNotCompress:
+- png
+- assets/TEXT/JapanesePunctuation.txt
+- assets/anim/gta3.ini
+- assets/audio1.txt
+- assets/audio2.txt
+- assets/gta3.ini
+- assets/txd/SPLASH1.PNG

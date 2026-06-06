@@ -1,0 +1,9 @@
+models/fixedveh_atc.dir
+models/fixedveh_atc.img
+models/generic_ATC.txd
+models/gta3_atc.dir
+models/gta3_atc.img
+models/misc_ATC.txd
+models/oldveh_atc.dir
+models/oldveh_atc.img
+models/particle_ATC.txd
