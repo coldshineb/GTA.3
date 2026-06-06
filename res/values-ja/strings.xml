@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_google_play_services_enable_button">有効にする</string>
+    <string name="common_google_play_services_enable_text">%1$sの実行には、Google Play開発者サービスの有効化が必要です。</string>
+    <string name="common_google_play_services_enable_title">Google Play開発者サービスの有効化</string>
+    <string name="common_google_play_services_install_button">インストール</string>
+    <string name="common_google_play_services_install_text">「%1$s」の実行には Google Play 開発者サービスが必要ですが、お使いの端末にはインストールされていません。</string>
+    <string name="common_google_play_services_install_title">Google Play開発者サービスの入手</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play 開発者サービスの利用</string>
+    <string name="common_google_play_services_notification_ticker">Google Play開発者サービスのエラー</string>
+    <string name="common_google_play_services_unknown_issue">「%1$s」で Google Play 開発者サービスに問題が発生しています。もう一度お試しください。</string>
+    <string name="common_google_play_services_unsupported_text">「%1$s」の実行には Google Play 開発者サービスが必要ですが、お使いの端末ではサポートされていません。</string>
+    <string name="common_google_play_services_update_button">更新</string>
+    <string name="common_google_play_services_update_text">%1$sの実行にはGoogle Play開発者サービスの更新が必要です。</string>
+    <string name="common_google_play_services_update_title">Google Play開発者サービスの更新</string>
+    <string name="common_google_play_services_updating_text">%1$sの実行にはGoogle Play開発者サービスが必要ですが、このサービスは現在更新中です。</string>
+    <string name="common_google_play_services_wear_update_text">Google Play開発者サービスの新しいバージョンが必要です。まもなく自動更新されます。</string>
+    <string name="common_open_on_phone">スマートフォンで開く</string>
+    <string name="common_signin_button_text">ログイン</string>
+    <string name="common_signin_button_text_long">Googleにログイン</string>
+    <string name="fcm_fallback_notification_channel_label">その他</string>
+    <string name="s1">画像の保存</string>
+    <string name="s2">広告が画像ギャラリーに画像を保存することを許可しますか？</string>
+    <string name="s3">許可する</string>
+    <string name="s4">許可しない</string>
+    <string name="s5">カレンダーの予定の作成</string>
+    <string name="s6">広告がカレンダーの予定を作成することを許可しますか？</string>
+    <string name="s7">テスト広告</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="ACCEPT_EULA_BUTTON">承認</string>
+    <string name="ADDITIONAL_DATA_NEEDED">このゲームをプレイするには、インターネットから追加ファイルをダウンロードする必要があります。</string>
+    <string name="APPLICATION_EXITING_TEXT">アプリケーションを終了します。</string>
+    <string name="AUDIO_EXTRACTION_ERROR_MESSAGE">"There was a fatal error extracting the audio.
+Make sure you have enough memory on"</string>
+    <string name="CANCEL_BUTTON">キャンセル</string>
+    <string name="CANNOT_DOWNLOAD_LL_DATA">ダウンロード許可が下りませんでした。お使いの端末の時刻は正しくセットされていますか？</string>
+    <string name="CANNOT_WRITE_DATA">データ書き込みに失敗しました。内臓メモリーもしくはSDカードは利用できる状態にありますか？</string>
+    <string name="DATA_ACCESS_ERROR">データアクセスエラー</string>
+    <string name="DATA_ACCESS_ERROR_MESSAGE">"外部のファイルディレクトリにアクセスできません。
+USB共有がオンになっていないか確認してください。"</string>
+    <string name="DATA_INACCESSIBLE">データをダウンロードできません！　有効なインターネット接続があることを確認してください！</string>
+    <string name="DECLARE_EULA_BUTTON">拒否</string>
+    <string name="DOWNLOADING_FILES_TEXT">追加ファイルのダウンロード中</string>
+    <string name="DOWNLOAD_COMPLETE">ダウンロード完了</string>
+    <string name="ESTIMATED_COMPLETION_TEXT">完了予定時間</string>
+    <string name="EULA1">パートナー条件：本製品をご購入される前に、本サイト上の利用規約をお読みください。</string>
+    <string name="EULA2">rockstargames.com/eula上のライセンスに承諾する必要があります。限定コンテンツ、アンロック要素、ダウンロード コンテンツ、オンライン コンテンツ、各種サービスや機能など、特別な仕様に対する譲渡不能なアクセスには、一回限り有効なシリアルコード、追加費用、オンラインのアカウント登録（13歳以上）が必要になる場合があります。特別な仕様に対するアクセスにはインターネット接続環境が必要となる場合や、すべてのユーザーがご利用いただけない場合があります。また、通知から30日が経過後、これらを停止、変更、もしくは規約を変更して提供する場合があります。</string>
+    <string name="EULA3">本ビデオゲームの内容は完全に架空のものであり、実在のイベント、人物、もしくは団体などを表現や描写する意図はありません。メーカーおよびパブリッシャーが、このゲームで描写された行為を支持、許容、助長するものでは一切ありません。許可を得ないコピー、リバースエンジニアリング、送信、上演、レンタル、有料での実演、コピープロテクトの回避は固く禁じられています。</string>
+    <string name="EULA4">© 2000-2011 Rockstar Games, Inc. Rockstar Games、Grand Theft AutoおよびR*記号およびロゴは、Take-Two Interactive Software, Inc.の米国および他国における商標、もしくは登録商標です。</string>
+    <string name="EXIT_BUTTON">終了</string>
+    <string name="EXPANDING_AUDIO_FILES">音声ファイルを展開中です。お待ちください…</string>
+    <string name="FATAL_AUDIO_EXTRACTION">Error Extracting Audio.</string>
+    <string name="FILES_TEXT">ファイル</string>
+    <string name="LICENSE_ERROR">ライセンスを認証できません</string>
+    <string name="LICENSE_ERROR_MESSAGE">このアプリケーションの使用に必要な有効なライセンスが認証できません。詳細はサポートにお問い合わせください。アプリケーションを終了します。</string>
+    <string name="LOADING_MESSAGE">ロード中です。お待ちください…</string>
+    <string name="MINUTES_TEXT">分</string>
+    <string name="NEXT_BUTTON">次へ</string>
+    <string name="PLEASE_WAIT_TEXT">お待ちください…</string>
+    <string name="RETURN_TEXT">実行中 - ゲームに戻りますか？</string>
+    <string name="SECONDS_TEXT">秒</string>
+    <string name="app_name">GTA III 10周年記念</string>
+    <string name="xperiaplayoptimized_content">true</string>
+</resources>
