@@ -1,0 +1,9 @@
+models/fixedveh_pvr.dir
+models/fixedveh_pvr.img
+models/generic_PVR.txd
+models/gta3_pvr.dir
+models/gta3_pvr.img
+models/misc_PVR.txd
+models/oldveh_pvr.dir
+models/oldveh_pvr.img
+models/particle_PVR.txd

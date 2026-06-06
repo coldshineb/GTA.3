@@ -1,0 +1,520 @@
+objs
+200, twatfuck29, mm3_comtop1, 1, 2500, 0
+201, twatfuck01, mm3_comtop1, 1, 2500, 0
+202, twatfuck02, mm3_comtop4, 1, 2500, 0
+203, twatfuck03, mm3_comtop4, 1, 2500, 0
+204, twatfuck04, mm3_comtop4, 1, 2500, 0
+205, twatfuck05, mm3_comtop4, 1, 2500, 0
+206, twatfuck06, mm3_comtop4, 1, 299, 0
+207, twatfuck07, mm3_comtop4, 1, 2500, 0
+208, twatfuck08, mm3_comtop4, 1, 2500, 0
+209, twatfuck09, mm3_comtop1, 1, 2500, 0
+210, twatfuck10, mm3_comtop4, 1, 2500, 0
+211, twatfuck11, mm3_comtop3, 1, 2500, 0
+212, twatfuck12, mm3_comtop3, 1, 2500, 0
+213, twatfuck13, mm3_comtop4, 1, 299, 0
+214, twatfuck14, mm3_comtop4, 1, 2500, 0
+215, twatfuck15, mm3_comtop4, 1, 200, 0
+216, twatfuck16, mm3_comtop3, 1, 2500, 0
+217, twatfuck17, mm3_comtop4, 1, 2500, 0
+218, twatfuck18, mm3_comtop3, 1, 2500, 0
+219, twatfuck19, mm3_comtop4, 1, 2500, 0
+220, twatfuck20, mm3_comtop1, 1, 2500, 0
+221, twatfuck21, mm3_comtop4, 1, 299, 0
+222, twatfuck23, mm3_comtop1, 1, 2500, 0
+223, twatfuck24, mm3_comtop4, 1, 200, 0
+224, twatfuck25, mm3_comtop4, 1, 200, 0
+225, twatfuck26, mm3_comtop4, 1, 2500, 0
+226, twatfuck27, mm3_comtop4, 1, 200, 0
+227, twatfuck28, mm3_comtop4, 1, 200, 0
+228, twatfuck72, mm3_combits9, 1, 2500, 0
+229, twatfuck30, mm3_comtop6, 1, 2500, 0
+230, twatfuck31, mm3_comtop6, 1, 2500, 0
+231, twatfuck32, mm3_comtop2, 1, 2500, 0
+232, twatfuck33, mm3_comtop2, 1, 2500, 0
+233, twatfuck34, mm3_comtop2, 1, 2500, 0
+234, twatfuck35, mm3_comtop2, 1, 2500, 0
+235, combit1, mm3_combits6, 1, 100, 0
+236, twatfuck37, mm3_comtop6, 1, 2500, 0
+237, twatfuck38, mm3_comtop2, 1, 299, 0
+238, twatfuck39, mm3_comtop6, 1, 2500, 0
+239, twatfuck43, mm3_comtop6, 1, 2500, 0
+240, twatfuck44, mm3_comtop1, 1, 2500, 0
+241, twatfuck45, mm3_comtop1, 1, 2500, 0
+242, twatfuck46, mm3_comtop1, 1, 2500, 0
+243, twatfuck47, mm3_comtop1, 1, 2500, 0
+244, twatfuck48, mm3_comtop2, 1, 2500, 0
+245, twatfuck49, mm3_comtop2, 1, 2500, 0
+246, twatfuck50, mm3_comtop1, 1, 2500, 0
+247, twatfuck51, mm3_comtop1, 1, 2500, 0
+248, twatfuck52, mm3_comtop1, 1, 2500, 0
+249, twatfuck53, mm3_comtop1, 1, 2500, 0
+250, twatfuck54, mm3_comtop2, 1, 2500, 0
+251, twatfuck55, mm3_comtop2, 1, 2500, 0
+252, twatfuck66, mm3_combits7, 1, 2500, 0
+253, twatfuck74, mm3_combits8, 1, 2500, 0
+254, twatfuck56, mm3_comtop6, 1, 2500, 0
+255, twatfuck57, mm3_comtop6, 1, 2500, 0
+256, twatfuck70, mm3_combits4, 1, 2500, 0
+257, twatfuck67, mm3_combits5, 1, 2500, 0
+258, twatfuck69, mm3_combits2, 1, 2500, 0
+259, twatfuck58, mm3_combits3, 1, 2500, 0
+260, twatfuck68, mm3_combits11, 1, 2500, 0
+261, twatfuck71, mm3_combits1, 1, 2500, 0
+262, twatfuck59, mm3_sub_ind, 1, 2500, 0
+263, twatfuck76, mm3_sub_ind, 1, 2500, 0
+264, twatfuck62, mm3_inbits5, 1, 2500, 0
+265, mm3_twatty04, skank_buildings, 1, 1500, 0
+266, mm3_twatty02, skank_buildings, 1, 1500, 0
+267, mm3_twatty01, skank_buildings, 1, 1500, 0
+268, mm3_twatty03, skank_buildings, 1, 1500, 0
+269, twatfuck60, mm3_inbits4, 1, 2500, 0
+270, twatfuck75, mm3_inbits6, 1, 2500, 0
+271, twatfuck61, mm3_inbits2, 1, 2500, 0
+272, twatfuck64, mm3_inbits1, 1, 2500, 0
+273, twatfuck65, mm3_inbits3, 1, 2500, 0
+274, twatfuck63, mm3_combits10, 1, 2500, 0
+275, outer_walls_1, mainstuff, 1, 45, 0
+276, outer_walls_2, mainstuff, 1, 45, 0
+277, outer_walls_3, mainstuff, 1, 45, 0
+278, window1, windows, 1, 100, 4
+279, window2, windows, 1, 100, 0
+280, window3, windows, 1, 100, 0
+281, window4, windows, 1, 100, 0
+282, window5, windows, 1, 100, 0
+283, window7, windows, 1, 100, 0
+284, window6, windows, 1, 100, 0
+285, window18, windows, 1, 100, 4
+286, window17, windows, 1, 100, 4
+287, window16, windows, 1, 100, 4
+288, window21, windows, 1, 100, 4
+289, window22, windows, 1, 100, 4
+290, window20, windows, 1, 100, 4
+291, window19, windows, 1, 100, 4
+292, window9l0, windows, 1, 100, 4
+293, window8, windows, 1, 100, 4
+294, window10, windows, 1, 100, 4
+295, window11, windows, 1, 100, 4
+296, window12, windows, 1, 100, 4
+297, window13, windows, 1, 100, 4
+298, window15, windows, 1, 100, 4
+299, window14, windows, 1, 100, 4
+300, window23, windows, 1, 100, 4
+301, window69, windows, 1, 100, 4
+302, wood_ground1_flr2, mainstuff, 1, 100, 0
+303, igbit_flr2, mainstuff, 1, 100, 0
+304, Box19, mainstuff, 1, 100, 0
+305, Box21, mainstuff, 1, 100, 0
+306, airvent1_flr2, mainstuff, 1, 100, 0
+307, ceilingtiles1_flr2, mainstuff, 1, 100, 0
+308, Mesh05, mainstuff, 1, 100, 0
+309, floortiles1_flr2, mainstuff, 1, 100, 0
+310, ground_joists1_flr2, mainstuff, 1, 100, 0
+311, shadow1_flr2, fl_shadow, 1, 100, 4
+312, floorbits_flr2_1, groundthings, 1, 100, 0
+313, floorbits_4_flr2, groundthings, 1, 100, 0
+314, floorbits_3_lflr2, groundthings, 1, 100, 0
+315, floorbits_2_flr2, groundthings, 1, 100, 0
+316, ceilingtiles_onfloor_2, groundthings, 1, 100, 0
+317, outer_walls_1_flr2, mainstuff, 1, 100, 0
+318, outer_walls_3_flr2, mainstuff, 1, 100, 0
+319, ceiling_2_flr2, mainstuff, 1, 100, 0
+320, floortiles2_flr2, mainstuff, 1, 100, 0
+321, floortiles4_flr2, mainstuff, 1, 100, 0
+322, ow2_flr2, fl_shadow, 1, 100, 4
+323, wood_ground2_flr2, mainstuff, 1, 100, 0
+324, ground_joists2_flr2, mainstuff, 1, 100, 0
+325, ground_joists3_flr2, mainstuff, 1, 100, 0
+326, ground_joists4_flr2, mainstuff, 1, 100, 0
+327, airvent2_flr2, mainstuff, 1, 100, 0
+328, airvent3_flr2, mainstuff, 1, 100, 0
+329, airvent4_flr2, mainstuff, 1, 100, 0
+330, ceilingtiles2_flr2, mainstuff, 1, 100, 0
+331, ceilingtiles3_flr2, mainstuff, 1, 100, 0
+332, ceilingtiles4_flr2, mainstuff, 1, 100, 0
+333, doorway_bit01, mainstuff, 1, 100, 0
+334, outer_walls_flr2_4, mainstuff, 1, 100, 0
+335, Box23, mainstuff, 1, 100, 0
+336, Box24, mainstuff, 1, 100, 0
+337, window3_flr2, windows, 1, 100, 0
+338, windows_flr2, windows, 1, 100, 0
+339, window16_flr2, windows, 1, 100, 0
+340, window22_flr2, windows, 1, 100, 0
+341, timber_pile_1_flr2, woodpile, 1, 100, 0
+342, timber_pile_3_flr2, woodpile, 1, 100, 0
+343, Box29, mainstuff, 1, 100, 0
+344, ground_joistss2_flr2, mainstuff, 1, 100, 0
+345, wood_ground1_flr3, mainstuff, 1, 100, 0
+346, plank_thing, mm3_comtop4, 1, 100, 0
+347, Object06, mainstuff, 1, 100, 0
+348, wood_ground2_flr3, mainstuff, 1, 100, 0
+349, outer_walls_flr3_4, mainstuff, 1, 100, 0
+350, outer_walls_1_flr3, mainstuff, 1, 100, 0
+351, outer_walls_3_flr3, mainstuff, 1, 100, 0
+352, outer_walls_2_flr2, mainstuff, 1, 100, 0
+353, r_walls_2_flr2, mainstuff, 1, 100, 0
+354, low_scaff04, mainstuff, 1, 250, 0
+355, scaff_bit070, scaffold, 1, 7, 0
+356, scaff_bit002, scaffold, 1, 7, 0
+357, scaff_bit003, scaffold, 1, 7, 0
+358, scaff_bit004, scaffold, 1, 7, 0
+359, scaff_bit005, scaffold, 1, 7, 0
+360, scaff_bit006, scaffold, 1, 7, 0
+361, scaff_bit007, scaffold, 1, 7, 0
+362, scaff_bit008, scaffold, 1, 7, 0
+363, scaff_bit009, scaffold, 1, 7, 0
+364, scaff_bit010, scaffold, 1, 7, 0
+365, scaff_bit011, scaffold, 1, 7, 0
+366, scaff_bit012, scaffold, 1, 7, 0
+367, scaff_bit013, scaffold, 1, 7, 0
+368, scaff_bit014, scaffold, 1, 7, 0
+369, scaff_bit015, scaffold, 1, 7, 0
+370, scaff_bit016, scaffold, 1, 7, 0
+371, scaff_bit017, scaffold, 1, 7, 0
+372, scaff_bit018, scaffold, 1, 7, 0
+373, scaff_bit019, scaffold, 1, 7, 0
+374, scaff_bit020, scaffold, 1, 7, 0
+375, scaff_bit1041, scaffold, 1, 7, 0
+376, scaff_bit022, scaffold, 1, 14, 0
+377, scaff_bit023, scaffold, 1, 7, 0
+378, scaff_bit024, scaffold, 1, 7, 0
+379, scaff_bit025, scaffold, 1, 7, 0
+380, scaff_bit026, scaffold, 1, 7, 0
+381, scaff_bit027, scaffold, 1, 14, 0
+382, scaff_bit028, scaffold, 1, 14, 0
+383, scaff_bit1042, scaffold, 1, 7, 0
+384, scaff_bit1043, scaffold, 1, 7, 0
+385, scaff_bit031, scaffold, 1, 7, 0
+386, scaff_bit032, scaffold, 1, 7, 0
+387, scaff_bit033, scaffold, 1, 7, 0
+388, scaff_bit034, scaffold, 1, 7, 0
+389, scaff_bit035, scaffold, 1, 7, 0
+390, scaff_bit036, scaffold, 1, 7, 0
+391, scaff_bit037, scaffold, 1, 7, 0
+392, scaff_bit038, scaffold, 1, 7, 0
+393, scaff_bit039, scaffold, 1, 7, 0
+394, scaff_bit040, scaffold, 1, 7, 0
+395, scaff_bit041, scaffold, 1, 7, 0
+396, scaff_bit042, scaffold, 1, 7, 0
+397, scaff_bit043, scaffold, 1, 7, 0
+398, scaff_bit044, scaffold, 1, 7, 0
+399, scaff_bit045, scaffold, 1, 7, 0
+400, scaff_bit046, scaffold, 1, 7, 0
+401, scaff_bit047, scaffold, 1, 7, 0
+402, scaff_bit048, scaffold, 1, 7, 0
+403, scaff_bit049, scaffold, 1, 7, 0
+404, scaff_bit050, scaffold, 1, 7, 0
+405, scaff_bit051, scaffold, 1, 7, 0
+406, scaff_bit052, scaffold, 1, 13, 0
+407, scaff_bit053, scaffold, 1, 7, 0
+408, scaff_bit054, scaffold, 1, 7, 0
+409, scaff_bit055, scaffold, 1, 7, 0
+410, scaff_bit056, scaffold, 1, 7, 0
+411, scaff_bit057, scaffold, 1, 13, 0
+412, scaff_bit058, scaffold, 1, 13, 0
+413, scaff_bit059, scaffold, 1, 7, 0
+414, scaff_bit060, scaffold, 1, 7, 0
+415, low_scaff01, changeme, 1, 250, 0
+416, metalsupport13, mainstuff, 1, 100, 0
+417, scaff_bit061, scaffold, 1, 7, 0
+418, scaff_bit062, scaffold, 1, 7, 0
+419, scaff_bit063, scaffold, 1, 7, 0
+420, scaff_bit064, scaffold, 1, 7, 0
+421, scaff_bit065, scaffold, 1, 7, 0
+422, scaff_bit066, scaffold, 1, 7, 0
+423, scaff_bit067, scaffold, 1, 7, 0
+424, scaff_bit068, scaffold, 1, 7, 0
+425, scaff_bit069, scaffold, 1, 7, 0
+426, outer_walls_4, mainstuff, 1, 45, 0
+427, scaff_bit001, scaffold, 1, 7, 0
+428, scaff_bit071, scaffold, 1, 7, 0
+429, scaff_bit072, scaffold, 1, 7, 0
+430, scaff_bit073, scaffold, 1, 13, 0
+431, scaff_bit074, scaffold, 1, 7, 0
+432, scaff_bit075, scaffold, 1, 12, 0
+433, scaff_bit076, scaffold, 1, 13, 0
+434, scaff_bit077, scaffold, 1, 12, 0
+435, scaff_bit078, scaffold, 1, 13, 0
+436, scaff_bit079, scaffold, 1, 7, 0
+437, scaff_bit080, scaffold, 1, 12, 0
+438, scaff_bit081, scaffold, 1, 7, 0
+439, low_scaff02, mainstuff, 1, 100, 0
+440, scaff_bit082, scaffold, 1, 7, 0
+441, scaff_bit083, scaffold, 1, 7, 0
+442, scaff_bit084, scaffold, 1, 7, 0
+443, scaff_bit085, scaffold, 1, 10, 0
+444, scaff_bit086, scaffold, 1, 7, 0
+445, scaff_bit087, scaffold, 1, 7, 0
+446, scaff_bit088, scaffold, 1, 7, 0
+447, outer_walls_flr4, mainstuff, 1, 50, 0
+448, outer_walls_3_flr4, mainstuff, 1, 50, 0
+449, r_walls_2_flr4, mainstuff, 1, 50, 0
+450, outer_walls_1_flr4, mainstuff, 1, 50, 0
+451, outer_walls_1_flr5, mainstuff, 1, 200, 0
+452, outer_walls_1_flr6, mainstuff, 1, 200, 0
+453, metalsupport14, mainstuff, 1, 100, 4
+454, metalsupport15, mainstuff, 1, 100, 4
+455, metalsupport16, mainstuff, 1, 100, 4
+456, metalsupport17, mainstuff, 1, 100, 4
+457, metalsupport18, mainstuff, 1, 100, 4
+458, outer_walls_1_flr13, mainstuff, 1, 100, 0
+459, outer_walls_1_flr14, mainstuff, 1, 100, 0
+460, LODdlayer3, mainstuff, 1, 250, 0
+461, crane_cabin, mm3_comtop4, 1, 100, 0
+462, Box01, mainstuff, 1, 250, 4
+463, Box34, mainstuff, 1, 250, 0
+464, crane_pivot, mm3_comtop4, 1, 100, 0
+465, Mesh07, mainstuff, 1, 250, 0
+466, Mesh08, scaffold, 1, 100, 0
+467, LODdlayer4, mainstuff, 1, 250, 0
+468, LODdlayer1, mainstuff, 1, 250, 0
+469, LODdlayer2, mainstuff, 1, 250, 0
+470, LODdlayer05, mainstuff, 1, 250, 0
+471, girdlayer05, mainstuff, 1, 16, 0
+472, LODdlayer06, mainstuff, 1, 250, 0
+473, girdlayer06, mainstuff, 1, 16, 0
+474, girdlayer07, mainstuff, 1, 16, 0
+475, LODdlayer07, mainstuff, 1, 250, 0
+476, LODdlayer08, mainstuff, 1, 250, 0
+477, girdlayer08, mainstuff, 1, 16, 0
+478, LODdlayer09, mainstuff, 1, 250, 0
+479, girdlayer09, mainstuff, 1, 16, 0
+480, LODdlayer10, mainstuff, 1, 250, 0
+481, girdlayer10, mainstuff, 1, 16, 0
+482, girdlayer11, mainstuff, 1, 16, 0
+483, LODdlayer11, mainstuff, 1, 250, 0
+484, LODdlayer12, mainstuff, 1, 250, 0
+485, girdlayer12, mainstuff, 1, 16, 0
+486, LODdlayer13, mainstuff, 1, 250, 0
+487, girdlayer13, mainstuff, 1, 16, 0
+488, LODdlayer14, mainstuff, 1, 250, 0
+489, girdlayer14, mainstuff, 1, 16, 0
+490, girdlayer15, mainstuff, 1, 16, 0
+491, LODdlayer15, mainstuff, 1, 250, 0
+492, LODdlayer16, mainstuff, 1, 250, 0
+493, girdlayer16, mainstuff, 1, 16, 0
+494, greenmesh01, scaffold, 1, 100, 4
+495, ceilingtiles2, mainstuff, 1, 45, 0
+496, inner_walls_bigbit, mainstuff, 1, 45, 0
+497, Box04, mainstuff, 1, 45, 0
+498, Box08, mainstuff, 1, 45, 0
+499, airvent1, vent, 1, 45, 0
+500, ceilingtiles1, mainstuff, 1, 45, 0
+501, Mesh02, mainstuff, 1, 45, 0
+502, floortiles1, floortiles, 1, 45, 0
+503, ground_joists1, mainstuff, 1, 45, 0
+504, ground_shadow1, fl_shadow, 1, 45, 4
+505, floorbits_1, groundthings, 1, 45, 4
+506, floorbits_4, groundthings, 1, 45, 4
+507, floorbits_3, groundthings, 1, 45, 4
+508, floorbits_2, groundthings, 1, 45, 4
+509, ceilingtiles_onfloor_1, groundthings, 1, 45, 4
+510, ceiling, mainstuff, 1, 45, 0
+511, floortiles2, floortiles, 1, 45, 0
+512, floortiles3, floortiles, 1, 45, 0
+513, floortiles4, floortiles, 1, 45, 0
+514, ground_shadow2, fl_shadow, 1, 45, 4
+515, wood_ground2, mainstuff, 1, 45, 0
+516, ground_joists2, mainstuff, 1, 45, 0
+517, ground_joists3, mainstuff, 1, 45, 0
+518, ground_joists4, mainstuff, 1, 45, 0
+519, airvent2, vent, 1, 45, 0
+520, airvent3, vent, 1, 45, 0
+521, airvent4, vent, 1, 45, 0
+522, wood_ground1, mainstuff, 1, 45, 0
+523, ceilingtiles3, mainstuff, 1, 45, 0
+524, ceilingtiles4, mainstuff, 1, 45, 0
+525, stairs1, the_stairs, 1, 20, 4
+526, stairs2, the_stairs, 1, 20, 4
+527, doorway_bit02, mainstuff, 1, 100, 0
+528, doorway_bit06, mainstuff, 1, 100, 0
+529, doorway_bit07, mainstuff, 1, 100, 0
+530, doorway_bit08, mainstuff, 1, 100, 0
+531, doorway_bit03, mainstuff, 1, 100, 0
+532, doorway_bit05, mainstuff, 1, 100, 0
+533, doorway_bit09, mainstuff, 1, 100, 0
+534, Box17, mainstuff, 1, 100, 0
+535, timber_pile_1, woodpile, 1, 30, 4
+536, timber_pile_2, woodpile, 1, 30, 4
+537, timber_pile_3, woodpile, 1, 30, 4
+538, pillarshadow3, groundthings, 1, 10, 4
+539, pillarshadow4, groundthings, 1, 10, 4
+540, pillarshadow1, groundthings, 1, 10, 4
+541, pillarshadow2, groundthings, 1, 10, 4
+542, stairs1_flr2, the_stairs, 1, 100, 0
+543, stairs2_flr2, the_stairs, 1, 100, 0
+544, pillarshadow3_flr2, groundthings, 1, 100, 0
+545, pillarshadow4_flr2, groundthings, 1, 100, 0
+546, pillarshadow1_flr2, groundthings, 1, 100, 0
+547, pillarshadow2_flr2, groundthings, 1, 100, 0
+548, metalsupport19, mainstuff, 1, 100, 4
+549, Object04, mainstuff, 1, 100, 4
+550, Object07, mainstuff, 1, 100, 4
+551, Object08, mainstuff, 1, 100, 4
+552, Object09, mainstuff, 1, 100, 4
+553, Mesh03, mainstuff, 1, 100, 4
+554, doorway_bit12, mainstuff, 1, 100, 0
+555, doorway_bit10, mainstuff, 1, 100, 0
+556, doorway_bit11, mainstuff, 1, 100, 0
+557, doorway_bit04, mainstuff, 1, 100, 0
+558, metalsupport21, mm3_comtop4, 1, 100, 0
+559, striplight01, mainstuff, 1, 100, 0
+560, striplight02, mainstuff, 1, 100, 0
+561, striplight03, mainstuff, 1, 100, 0
+562, striplight04, mainstuff, 1, 100, 0
+563, striplight05, scaffold, 1, 100, 0
+564, scaff_bit089, scaffold, 1, 100, 0
+565, scaff_bit090, scaffold, 1, 100, 0
+566, low_scaff03, mm3_comtop4, 1, 100, 0
+567, scaff_bit1044, scaffold, 1, 7, 0
+568, scaff_bit1045, scaffold, 1, 7, 0
+569, scaff_bit1046, scaffold, 1, 7, 0
+570, scaff_bit1047, scaffold, 1, 7, 0
+571, scaff_bit1048, scaffold, 1, 7, 0
+572, scaff_bit1049, scaffold, 1, 7, 0
+573, scaff_bit1050, scaffold, 1, 100, 0
+574, scaff_bit1051, scaffold, 1, 7, 0
+575, scaff_bit1052, scaffold, 1, 7, 0
+576, scaff_bit1053, scaffold, 1, 7, 0
+577, scaff_bit1054, scaffold, 1, 100, 0
+578, scaff_bit1055, scaffold, 1, 100, 0
+579, scaff_bit1056, scaffold, 1, 100, 0
+580, scaff_bit1057, scaffold, 1, 7, 0
+581, scaff_bit1058, scaffold, 1, 7, 0
+582, scaff_bit106, scaffold, 1, 100, 0
+583, scaff_bit107, scaffold, 1, 100, 0
+584, scaff_bit108, scaffold, 1, 100, 0
+585, scaff_bit109, scaffold, 1, 100, 0
+586, scaff_bit110, scaffold, 1, 100, 0
+587, scaff_bit111, scaffold, 1, 100, 0
+588, scaff_bit1059, scaffold, 1, 100, 0
+589, scaff_bit1060, scaffold, 1, 7, 0
+590, scaff_bit1061, scaffold, 1, 7, 0
+591, scaff_bit1062, scaffold, 1, 7, 0
+592, scaff_bit1063, scaffold, 1, 7, 0
+593, scaff_bit1064, scaffold, 1, 7, 0
+594, scaff_bit1065, scaffold, 1, 100, 0
+595, scaff_bit1066, scaffold, 1, 7, 0
+596, scaff_bit1067, scaffold, 1, 7, 0
+597, scaff_bit1068, scaffold, 1, 7, 0
+598, scaff_bit1069, scaffold, 1, 7, 0
+599, scaff_bit1070, scaffold, 1, 7, 0
+600, scaff_bit1071, scaffold, 1, 7, 0
+601, scaff_bit1072, scaffold, 1, 7, 0
+602, scaff_bit1073, scaffold, 1, 7, 0
+603, scaff_bit1074, scaffold, 1, 7, 0
+604, scaff_bit1075, scaffold, 1, 7, 0
+605, scaff_bit1076, scaffold, 1, 10, 0
+606, scaff_planks07, scaffold, 1, 30, 0
+607, greenmesh02, scaffold, 1, 100, 4
+608, greenmesh03, scaffold, 1, 100, 4
+609, greenmesh04, scaffold, 1, 100, 4
+610, greenmesh05, scaffold, 1, 100, 4
+611, Object10, mainstuff, 1, 100, 4
+612, Object11, mainstuff, 1, 100, 4
+613, Object12, mainstuff, 1, 100, 4
+614, Object13, mainstuff, 1, 100, 4
+615, scaff_bit99, scaffold, 1, 100, 0
+616, scaff_bit1010, scaffold, 1, 100, 0
+617, scaff_bit1020, scaffold, 1, 100, 0
+618, scaff_bit1030, scaffold, 1, 100, 0
+619, scaff_bit1040, scaffold, 1, 100, 0
+620, wood_top, mainstuff, 1, 100, 0
+621, wood_top2, mainstuff, 1, 100, 0
+622, girdlayer3, mainstuff, 1, 16, 0
+623, girdlayer4, mainstuff, 1, 16, 0
+624, girdlayer2, mainstuff, 1, 16, 0
+625, girdlayer1, mainstuff, 1, 16, 0
+626, Mesh10, scaffold, 1, 100, 0
+627, plank_panel, scaffold, 1, 100, 0
+628, floorshadow3, fl_shadow, 1, 100, 4
+629, stairs1_flr3, the_stairs, 1, 100, 0
+630, stairs2_flr3, the_stairs, 1, 100, 0
+631, block_stair2, mainstuff, 1, 100, 0
+632, block_stair1, mainstuff, 1, 100, 0
+633, boards1_mm3, mm3_comtop4, 1, 100, 0
+634, crane, mainstuff, 1, 250, 4
+635, scaff_bit131, scaffold, 1, 100, 0
+636, scaff_bit132, scaffold, 1, 100, 0
+637, scaff_bit133, scaffold, 1, 7, 0
+638, scaff_bit134, scaffold, 1, 100, 0
+639, scaff_bit135, scaffold, 1, 7, 0
+640, scaff_bit136, scaffold, 1, 100, 0
+641, scaff_bit137, scaffold, 1, 7, 0
+642, scaff_bit138, scaffold, 1, 7, 0
+643, scaff_bit139, scaffold, 1, 7, 0
+644, Box92, scaffold, 1, 250, 0
+645, scaff_planks02, scaffold, 1, 30, 0
+646, scaff_planks06, scaffold, 1, 30, 0
+647, scaff_planks03, scaffold, 1, 30, 0
+648, scaff_planks01, scaffold, 1, 30, 0
+649, scaff_planks04, scaffold, 1, 30, 0
+650, scaff_planks05, scaffold, 1, 30, 0
+651, scaff_planks08, scaffold, 1, 30, 0
+652, scaff_planks09, scaffold, 1, 30, 0
+653, scaff_planks10, scaffold, 1, 30, 0
+654, scaff_planks11, scaffold, 1, 30, 0
+655, scaff_planks12, scaffold, 1, 30, 0
+656, Box93, scaffold, 1, 250, 0
+end
+tobj
+end
+path
+ped, 619, scaff_bit1040
+	2, 6, 0, 52, 133, 99, 160, 1, 1
+	2, 2, 0, -109, 0, 27, 160, 1, 1
+	2, 3, 0, -33, 1, 26, 160, 1, 1
+	2, 4, 0, 33, 1, 56, 160, 1, 1
+	2, 0, 0, 52, 19, 56, 160, 1, 1
+	1, 1, 0, -237, 1, -28, 160, 1, 1
+	1, -1, 0, -8, 303, 102, 160, 1, 1
+	0, -1, 0, 0, 0, 0, 0, -78, 17
+	0, -1, 0, 0, 0, 0, 0, 120, -48
+	0, -1, 0, 0, 0, 0, 0, -25, 18
+	0, -1, 0, 0, 0, 0, 0, 0, 52
+	0, -1, 0, 0, 0, 0, 0, -41, -97
+ped, 620, wood_top
+	2, 1, 0, 178, 78, 0, 160, 1, 1
+	2, 2, 0, 59, -78, 0, 160, 1, 1
+	2, 3, 0, -59, -139, 0, 160, 1, 1
+	2, 4, 0, -178, -139, 0, 160, 1, 1
+	2, 5, 0, -296, -234, 0, 160, 1, 1
+	2, 6, 0, -415, -295, 0, 160, 1, 1
+	2, 7, 0, -534, -234, 0, 160, 1, 1
+	2, 8, 0, -653, -78, 0, 160, 1, 1
+	2, 9, 0, -653, 78, 0, 160, 1, 1
+	2, 10, 0, -534, 312, 0, 160, 1, 1
+	2, 11, 0, -415, 234, 0, 160, 1, 1
+	2, -1, 0, -178, -78, 0, 160, 1, 1
+ped, 628, floorshadow3
+	2, 11, 0, -191, 161, 0, 160, 1, 1
+	2, 2, 0, 296, -234, 0, 160, 1, 1
+	2, 3, 0, 178, -234, 0, 160, 1, 1
+	2, 4, 0, 59, -153, 0, 160, 1, 1
+	2, 5, 0, -59, -201, 0, 160, 1, 1
+	2, 6, 0, -296, -234, 0, 160, 1, 1
+	2, 7, 0, -358, -102, 0, 160, 1, 1
+	2, 8, 0, -483, -63, 0, 160, 1, 1
+	2, 9, 0, -451, 86, 0, 160, 1, 1
+	2, 0, 0, -320, 155, 0, 160, 1, 1
+	1, 1, 0, 388, 77, 0, 160, 1, 1
+	1, -1, 0, -30, 232, 0, 160, 1, 1
+end
+2dfx
+560, 0.00012207, 0.725098, -0.023941, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+560, 0, 0.237427, -0.0238342, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+560, 0.000244141, -0.250244, -0.0242767, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+560, 0, -0.737915, -0.0241547, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+561, 0.00012207, 0.725098, -0.023941, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+561, 0, 0.237427, -0.0238342, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+561, 0.000244141, -0.250244, -0.0242767, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+561, 0, -0.737915, -0.0241547, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+562, 0.00012207, 0.725098, -0.023941, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+562, 0, 0.307037, -0.17038, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+562, 0.000244141, -0.165283, -0.322556, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+562, 0, -0.680267, -0.487198, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+563, -0.107788, 0.00265503, 0.253876, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+563, -0.3125, 0.00231934, 0.640076, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+563, 0.149292, 0.0027771, -0.221497, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+563, 0.362915, 0.0050354, -0.609756, 50, 50, 50, 200, 0, "coronastar", "shad_exp", 100, 18, 1, 8, 40, 1, 0, 0, 0
+end

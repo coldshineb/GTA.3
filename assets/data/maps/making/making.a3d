@@ -1,0 +1,3796 @@
+#
+# Filename: d:\gta3_pc\data\maps\making\making.a3d
+# Max file: D:\gtf\art\models\Banks_industrial\making.max
+# Written by: aarong
+# Date: 28/03/2002, Time: 15:50:28
+#
+
+Component {
+    Name	dockcranescale_L0
+    Parent	ROOT
+    Sibling	mak_fratea_l0
+    Child	NULL
+    XForm {
+        Position	-331.498260, -158.807526, 65.959305
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	2.005468, 3.110949, 9.961413
+        Size	29.330135, 45.215660, 67.374420
+    }
+    BoundSphere {
+        Position	2.005468, 3.110949, 9.961413
+        Radius	45.016552
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	272.000000
+        bool	"Normal cull"	0
+        string	TXD	doccrane
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box22
+        Position	12.096100, -12.373596, -16.917694
+        Size	1.474743, 1.301179, 10.387996
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box23
+        Position	12.096100, -4.357590, -12.589638
+        Size	1.474743, 17.333172, 1.731874
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box24
+        Position	12.096100, 3.641571, -17.724743
+        Size	1.474741, 1.334833, 12.002090
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box25
+        Position	-7.994537, -12.381348, -17.724747
+        Size	1.479795, 1.285670, 12.002093
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box27
+        Position	-7.994537, 3.641571, -17.724743
+        Size	1.479795, 1.334833, 12.002090
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColMesh {
+        Name	Collision_Mesh31
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	16
+            Vertex	11.358722, 2.974161, -22.111692
+            Vertex	11.358722, 4.259833, -22.111694
+            Vertex	-7.254628, 2.974161, -22.111692
+            Vertex	-7.254628, 4.259833, -22.111696
+            Vertex	11.358722, 2.974159, -23.725788
+            Vertex	11.358722, 4.259831, -23.725792
+            Vertex	-7.254628, 2.974159, -23.725788
+            Vertex	-7.254628, 4.259831, -23.725792
+            Vertex	10.648938, 2.974161, -23.290497
+            Vertex	10.648938, 4.259833, -23.290501
+            Vertex	-6.544846, 4.259833, -23.290501
+            Vertex	-6.544846, 2.974161, -23.290497
+            Vertex	10.906845, 2.974160, -23.720854
+            Vertex	10.906845, 4.259831, -23.720854
+            Vertex	-6.802752, 2.974159, -23.720854
+            Vertex	-6.802752, 4.259831, -23.720854
+        }
+        FaceArray {
+            Number	22
+            Face	0, 1, 9
+            Face	9, 8, 0
+            Face	3, 2, 11
+            Face	11, 10, 3
+            Face	4, 0, 8
+            Face	8, 12, 4
+            Face	1, 5, 13
+            Face	13, 9, 1
+            Face	5, 4, 12
+            Face	12, 13, 5
+            Face	2, 6, 14
+            Face	14, 11, 2
+            Face	7, 3, 10
+            Face	10, 15, 7
+            Face	6, 7, 15
+            Face	15, 14, 6
+            Face	10, 11, 8
+            Face	8, 9, 10
+            Face	11, 14, 12
+            Face	12, 8, 11
+            Face	15, 10, 9
+            Face	9, 13, 15
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColMesh {
+        Name	Collision_Mesh32
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	32
+            Vertex	12.833463, 2.974161, -22.111692
+            Vertex	12.833463, 4.259833, -22.111694
+            Vertex	12.833463, 2.974159, -23.725788
+            Vertex	12.833463, 4.259831, -23.725792
+            Vertex	16.670534, 3.288491, -23.723846
+            Vertex	16.670534, 3.288491, -22.829142
+            Vertex	16.670534, 4.124645, -23.723846
+            Vertex	16.670534, 4.124645, -22.829142
+            Vertex	-12.659600, 3.272456, -23.723846
+            Vertex	-12.659600, 3.272456, -22.829142
+            Vertex	-8.822529, 2.958126, -22.111692
+            Vertex	-8.822529, 2.958125, -23.725788
+            Vertex	-12.659600, 4.108610, -23.723846
+            Vertex	-8.822529, 4.243796, -23.725792
+            Vertex	-8.822529, 4.243798, -22.111694
+            Vertex	-12.659600, 4.108610, -22.829142
+            Vertex	-12.659600, -12.732906, -23.723846
+            Vertex	-12.659600, -12.732906, -22.829142
+            Vertex	-8.822527, -13.047236, -22.111692
+            Vertex	-8.822527, -13.047237, -23.725788
+            Vertex	-12.659600, -11.896752, -23.723846
+            Vertex	-8.822527, -11.761566, -23.725792
+            Vertex	-8.822527, -11.761565, -22.111694
+            Vertex	-12.659600, -11.896752, -22.829142
+            Vertex	16.670536, -12.732905, -23.723846
+            Vertex	16.670536, -12.732905, -22.829142
+            Vertex	12.833463, -13.047235, -22.111692
+            Vertex	12.833463, -13.047236, -23.725788
+            Vertex	16.670536, -11.896750, -23.723846
+            Vertex	12.833463, -11.761565, -23.725792
+            Vertex	12.833463, -11.761564, -22.111694
+            Vertex	16.670536, -11.896750, -22.829142
+        }
+        FaceArray {
+            Number	32
+            Face	4, 5, 0
+            Face	0, 2, 4
+            Face	6, 3, 1
+            Face	1, 7, 6
+            Face	0, 5, 7
+            Face	7, 1, 0
+            Face	5, 4, 6
+            Face	6, 7, 5
+            Face	9, 8, 10
+            Face	11, 10, 8
+            Face	13, 12, 14
+            Face	15, 14, 12
+            Face	9, 10, 15
+            Face	14, 15, 10
+            Face	8, 9, 12
+            Face	15, 12, 9
+            Face	17, 16, 18
+            Face	19, 18, 16
+            Face	21, 20, 22
+            Face	23, 22, 20
+            Face	17, 18, 23
+            Face	22, 23, 18
+            Face	16, 17, 20
+            Face	23, 20, 17
+            Face	24, 25, 26
+            Face	26, 27, 24
+            Face	28, 29, 30
+            Face	30, 31, 28
+            Face	26, 25, 31
+            Face	31, 30, 26
+            Face	25, 24, 28
+            Face	28, 31, 25
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box26
+        Position	-7.997040, -4.357590, -12.589638
+        Size	1.474742, 17.333172, 1.731874
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box21
+        Position	2.052032, -12.365829, -22.024933
+        Size	18.613352, 1.285674, 3.401730
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	mak_fratea_l0
+    Parent	ROOT
+    Sibling	mak_frateb_l0
+    Child	NULL
+    XForm {
+        Position	-103.308228, 48.678040, 1.628891
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.058028, -4.318925, 0.155503
+        Size	4.212383, 8.901159, 3.477069
+    }
+    BoundSphere {
+        Position	-0.058028, -4.318925, 0.155503
+        Radius	5.244450
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	166.000000
+        bool	"Normal cull"	0
+        string	TXD	frate
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box11
+        Position	-0.107880, -4.312073, 0.162266
+        Size	4.112680, 8.887455, 3.463542
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	mak_frateb_l0
+    Parent	ROOT
+    Sibling	mak_fratec_l0
+    Child	NULL
+    XForm {
+        Position	-98.794250, 48.678040, 1.628891
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.058028, -4.318925, 0.155503
+        Size	4.212383, 8.901159, 3.477069
+    }
+    BoundSphere {
+        Position	-0.058028, -4.318925, 0.155503
+        Radius	5.244450
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	166.000000
+        bool	"Normal cull"	0
+        string	TXD	frate
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box10
+        Position	-0.107880, -4.312073, 0.162266
+        Size	4.112680, 8.887455, 3.463542
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	mak_fratec_l0
+    Parent	ROOT
+    Sibling	mak_billboard_l0
+    Child	NULL
+    XForm {
+        Position	-74.646179, 48.678040, 1.628891
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.058028, -4.318925, 0.155503
+        Size	4.212383, 8.901159, 3.477069
+    }
+    BoundSphere {
+        Position	-0.058028, -4.318925, 0.155503
+        Radius	5.244450
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	166.000000
+        bool	"Normal cull"	0
+        string	TXD	frate
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box09
+        Position	-0.107880, -4.312073, 0.162266
+        Size	4.112680, 8.887455, 3.463542
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	mak_billboard_l0
+    Parent	ROOT
+    Sibling	mak_Watertank_l0
+    Child	NULL
+    XForm {
+        Position	-63.674316, -8.864075, -5.653671
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.000000, -0.742775, 5.529933
+        Size	16.175892, 2.841482, 10.970701
+    }
+    BoundSphere {
+        Position	0.000000, -0.742775, 5.529933
+        Radius	9.806556
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	100.000000
+        bool	"Normal cull"	0
+        string	TXD	billboard
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box07
+        Position	-6.689697, -0.261521, 0.511022
+        Size	0.489826, 0.605079, 0.682079
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	10
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box08
+        Position	0.289200, -0.261521, 0.511022
+        Size	0.489826, 0.605079, 0.682079
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	10
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box13
+        Position	6.744396, -0.261521, 0.511022
+        Size	0.489826, 0.605079, 0.682079
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	10
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box06
+        Position	0.000000, -0.252820, 5.449612
+        Size	16.175892, 0.449358, 9.211272
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	mak_Watertank_l0
+    Parent	ROOT
+    Sibling	mak_ventchim_L0
+    Child	NULL
+    XForm {
+        Position	-34.022827, -4.680122, -1.974930
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.000001, 0.000001, 0.384596
+        Size	6.326195, 6.326195, 12.091852
+    }
+    BoundSphere {
+        Position	0.000001, 0.000001, 0.384596
+        Radius	7.055017
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	191.000000
+        bool	"Normal cull"	0
+        string	TXD	watertower
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box40
+        Position	-0.116852, -0.002310, -2.705487
+        Size	3.232410, 4.173275, 5.911686
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	22
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	mak_ventchim_L0
+    Parent	ROOT
+    Sibling	pipe2_l0
+    Child	NULL
+    XForm {
+        Position	10.706421, -2.292542, 1.707214
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.251631, -0.079850, 1.771276
+        Size	1.972928, 0.688701, 4.837093
+    }
+    BoundSphere {
+        Position	-0.251631, -0.079850, 1.771276
+        Radius	2.612076
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	131.000000
+        bool	"Normal cull"	0
+        string	TXD	pipes
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+}
+Component {
+    Name	pipe2_l0
+    Parent	ROOT
+    Sibling	junk_tyre_pilebig_L0
+    Child	NULL
+    XForm {
+        Position	15.383850, 29.505798, -0.268639
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.557911, -5.106843, -0.010812
+        Size	2.740756, 10.213684, 2.015275
+    }
+    BoundSphere {
+        Position	-0.557911, -5.106843, -0.010812
+        Radius	5.382667
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	177.000000
+        bool	"Normal cull"	0
+        string	TXD	pipes
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+}
+Component {
+    Name	junk_tyre_pilebig_L0
+    Parent	ROOT
+    Sibling	junk_tyre_pilemid_L0
+    Child	NULL
+    XForm {
+        Position	-10.839600, 8.119812, 0.847519
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.006617, -0.007153, 0.313059
+        Size	0.618661, 0.618661, 2.342980
+    }
+    BoundSphere {
+        Position	-0.006617, -0.007153, 0.313059
+        Radius	1.250504
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	110.000000
+        bool	"Normal cull"	0
+        string	TXD	tyres
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box42
+        Position	-0.006617, -0.007154, 0.313059
+        Size	0.618661, 0.618661, 2.342980
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	23
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	junk_tyre_pilemid_L0
+    Parent	ROOT
+    Sibling	junk_bit5_L0
+    Child	NULL
+    XForm {
+        Position	-11.517029, 8.087646, 0.847519
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.006617, -0.007153, -0.345134
+        Size	0.618661, 0.618661, 1.026593
+    }
+    BoundSphere {
+        Position	-0.006617, -0.007153, -0.345134
+        Radius	0.674421
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	100.000000
+        bool	"Normal cull"	0
+        string	TXD	tyres
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box41
+        Position	-0.006617, -0.007154, -0.345134
+        Size	0.618661, 0.618661, 1.026593
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	23
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	junk_bit5_L0
+    Parent	ROOT
+    Sibling	junk_bit6_L0
+    Child	NULL
+    XForm {
+        Position	-14.708862, 5.839355, 0.000000
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.166090, -1.082975, 0.000050
+        Size	4.392695, 3.205150, 0.000100
+    }
+    BoundSphere {
+        Position	-0.166090, -1.082975, 0.000050
+        Radius	2.692568
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	128.000000
+        bool	"Normal cull"	0
+        string	TXD	rubbish
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColMesh {
+        Name	"junk_bit5_L01- ColMesh01"
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	6
+            Vertex	-1.341663, -2.685549, 0.000000
+            Vertex	-0.549748, 0.519600, 0.000000
+            Vertex	1.972960, -0.789071, 0.000000
+            Vertex	-2.362438, -1.381458, 0.000000
+            Vertex	2.030257, -2.640530, 0.000000
+            Vertex	0.840531, 0.213261, 0.000000
+        }
+        FaceArray {
+            Number	4
+            Face	1, 3, 0
+            Face	1, 0, 5
+            Face	2, 5, 0
+            Face	2, 0, 4
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	junk_bit6_L0
+    Parent	ROOT
+    Sibling	car_fucko_L0
+    Child	NULL
+    XForm {
+        Position	-9.796204, 6.298706, 0.000000
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.346689, -1.219215, 0.843317
+        Size	5.418253, 4.716286, 1.686634
+    }
+    BoundSphere {
+        Position	0.346689, -1.219215, 0.843317
+        Radius	2.953438
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	137.000000
+        bool	"Normal cull"	0
+        string	TXD	rubbish
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColMesh {
+        Name	"junk_bit6_L02- ColMesh01"
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	12
+            Vertex	-1.218805, -3.577358, 0.000000
+            Vertex	-1.038971, 1.138928, 0.000000
+            Vertex	3.055815, -0.833923, 0.000000
+            Vertex	-2.362438, -1.381458, 0.000000
+            Vertex	2.204401, -2.949202, 0.000000
+            Vertex	1.812713, 0.777402, 0.000000
+            Vertex	0.021232, -1.989619, 1.686634
+            Vertex	-0.309128, 0.134750, 1.098430
+            Vertex	1.872465, -1.233610, 1.482699
+            Vertex	-1.157130, -1.350453, 1.261043
+            Vertex	0.897835, -2.334103, 1.063691
+            Vertex	0.851373, -0.259333, 1.462613
+        }
+        FaceArray {
+            Number	16
+            Face	7, 9, 6
+            Face	7, 6, 11
+            Face	8, 11, 6
+            Face	8, 6, 10
+            Face	1, 3, 9
+            Face	9, 7, 1
+            Face	3, 0, 6
+            Face	6, 9, 3
+            Face	5, 1, 7
+            Face	7, 11, 5
+            Face	2, 5, 11
+            Face	11, 8, 2
+            Face	0, 4, 10
+            Face	10, 6, 0
+            Face	4, 2, 8
+            Face	8, 10, 4
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	car_fucko_L0
+    Parent	ROOT
+    Sibling	fuckedup_skewlbus_L0
+    Child	NULL
+    XForm {
+        Position	7.152466, 4.625854, 0.871849
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.001615, 1.324166, -0.191917
+        Size	1.818531, 4.988121, 0.874848
+    }
+    BoundSphere {
+        Position	-0.001615, 1.324166, -0.191917
+        Radius	2.657491
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	133.000000
+        bool	"Normal cull"	0
+        string	TXD	fuckedcar
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box20
+        Position	0.000000, 1.252781, -0.191917
+        Size	1.583869, 4.845348, 0.874848
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	fuckedup_skewlbus_L0
+    Parent	ROOT
+    Sibling	lofucked_car_L0
+    Child	NULL
+    XForm {
+        Position	2.221619, 4.566833, 1.465462
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.014937, -0.275390, 0.029016
+        Size	3.281547, 13.010123, 3.613626
+    }
+    BoundSphere {
+        Position	0.014937, -0.275390, 0.029016
+        Radius	7.596149
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	168.000000
+        bool	"Normal cull"	0
+        string	TXD	schoolbus
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box17
+        Position	0.000215, 0.622709, 0.046177
+        Size	3.155949, 11.101256, 3.579303
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box18
+        Position	0.010414, -5.640667, -0.720649
+        Size	3.255948, 2.279569, 1.786108
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	lofucked_car_L0
+    Parent	ROOT
+    Sibling	mak_billsmall_l0
+    Child	NULL
+    XForm {
+        Position	7.307434, 11.771545, 0.302498
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.002209, 0.032400, 0.339826
+        Size	1.825881, 4.783140, 0.679652
+    }
+    BoundSphere {
+        Position	-0.002209, 0.032400, 0.339826
+        Radius	2.582354
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	132.000000
+        bool	"Normal cull"	0
+        string	TXD	fuckedcar
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box19
+        Position	-0.002209, 0.032400, 0.339826
+        Size	1.825881, 4.783140, 0.679652
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	mak_billsmall_l0
+    Parent	ROOT
+    Sibling	warehouse1z_L0
+    Child	NULL
+    XForm {
+        Position	-66.674011, -14.101563, -5.599052
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.000000, -0.442128, 3.291627
+        Size	9.628507, 1.691358, 6.530179
+    }
+    BoundSphere {
+        Position	0.000000, -0.442128, 3.291627
+        Radius	5.838367
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	100.000000
+        bool	"Normal cull"	0
+        string	TXD	billboard
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box14
+        Position	0.000000, -0.152553, 3.253560
+        Size	9.628507, 0.318735, 5.498730
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	warehouse1z_L0
+    Parent	ROOT
+    Sibling	cranetopb_l0
+    Child	NULL
+    XForm {
+        Position	-76.285004, -224.136505, 3.485589
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.000004, -0.050287, 0.000137
+        Size	21.427233, 30.514194, 7.121862
+    }
+    BoundSphere {
+        Position	0.000004, -0.050287, 0.000137
+        Radius	23.253672
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	200.000000
+        bool	"Normal cull"	0
+        string	TXD	warehouses
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box115
+        Position	-0.039894, -0.101257, -0.539916
+        Size	20.746273, 30.412254, 5.246653
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColMesh {
+        Name	Collision_Mesh16
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	6
+            Vertex	-10.668361, -15.206793, 1.696944
+            Vertex	-0.228105, -15.206794, 3.561068
+            Vertex	10.077912, 14.793207, 1.666339
+            Vertex	-10.668361, 14.793207, 1.696944
+            Vertex	-0.228105, 14.793207, 3.561068
+            Vertex	10.077913, -15.206789, 1.666340
+        }
+        FaceArray {
+            Number	4
+            Face	0, 1, 4
+            Face	4, 3, 0
+            Face	2, 4, 1
+            Face	1, 5, 2
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box28
+        Position	10.193115, 9.074310, -2.071324
+        Size	1.041003, 7.623719, 2.978939
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	1
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box29
+        Position	-10.409927, -11.226517, -2.308147
+        Size	0.607362, 3.523362, 2.267963
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	1
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box30
+        Position	-10.373100, 8.638809, -2.308147
+        Size	0.607363, 3.523364, 2.267963
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	1
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box33
+        Position	-0.337578, 14.981339, -1.846234
+        Size	15.857299, 0.450936, 3.335721
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	cranetopb_l0
+    Parent	ROOT
+    Sibling	cranetopa_l0
+    Child	NULL
+    XForm {
+        Position	-228.114960, -109.515594, 126.003059
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	23.968876, 1.224126, 11.423218
+        Size	116.713768, 8.122494, 33.392746
+    }
+    BoundSphere {
+        Position	23.968876, 1.224126, 11.423218
+        Radius	60.362675
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	750.000000
+        bool	"Normal cull"	0
+        string	TXD	generic
+        bool	"Do not fade"	0
+        bool	"Draw last"	1
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+}
+Component {
+    Name	cranetopa_l0
+    Parent	ROOT
+    Sibling	doc_shedwee1_L0
+    Child	NULL
+    XForm {
+        Position	-228.114960, -51.282074, 126.003059
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	36.884769, 1.112432, 10.834908
+        Size	149.711578, 10.843807, 34.569366
+    }
+    BoundSphere {
+        Position	36.884769, 1.112432, 10.834908
+        Radius	77.016525
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	750.000000
+        bool	"Normal cull"	0
+        string	TXD	generic
+        bool	"Do not fade"	0
+        bool	"Draw last"	1
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+}
+Component {
+    Name	doc_shedwee1_L0
+    Parent	ROOT
+    Sibling	fuel8_L0
+    Child	NULL
+    XForm {
+        Position	-37.157997, -385.749756, 9.524331
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.000000, 0.007533, -0.043988
+        Size	20.969965, 31.144295, 9.621950
+    }
+    BoundSphere {
+        Position	0.000000, 0.007533, -0.043988
+        Radius	19.690617
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	200.000000
+        bool	"Normal cull"	0
+        string	TXD	warehouse
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box104
+        Position	0.037395, -0.025085, -1.372540
+        Size	20.000000, 30.000275, 6.964845
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box105
+        Position	-8.813599, 15.059418, -2.161630
+        Size	1.798658, 0.238174, 0.266012
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box106
+        Position	-7.573399, 15.349854, -2.762773
+        Size	0.445552, 0.392632, 4.147386
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box107
+        Position	7.463625, 15.349854, -2.762773
+        Size	0.445552, 0.392632, 4.147386
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box108
+        Position	0.076138, 0.090515, -0.228406
+        Size	20.462927, 30.736326, 0.479776
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+    ColMesh {
+        Name	Collision_Mesh20
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	12
+            Vertex	9.210303, 15.174105, -4.766987
+            Vertex	9.429086, 15.047791, -4.766987
+            Vertex	9.429086, 15.300419, -4.766987
+            Vertex	9.219990, 15.121838, -1.242730
+            Vertex	9.469507, 15.082317, -1.401500
+            Vertex	9.378974, 15.318167, -1.401500
+            Vertex	10.200794, 15.239413, -0.373790
+            Vertex	10.451261, 15.206439, -0.532560
+            Vertex	10.354585, 15.439837, -0.532560
+            Vertex	10.200794, 15.154543, 2.408799
+            Vertex	10.451261, 15.121568, 2.408799
+            Vertex	10.354585, 15.354966, 2.408799
+        }
+        FaceArray {
+            Number	12
+            Face	1, 5, 4
+            Face	1, 2, 5
+            Face	2, 3, 5
+            Face	2, 0, 3
+            Face	4, 8, 7
+            Face	4, 5, 8
+            Face	5, 6, 8
+            Face	5, 3, 6
+            Face	7, 11, 10
+            Face	7, 8, 11
+            Face	8, 9, 11
+            Face	8, 6, 9
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+    ColMesh {
+        Name	Collision_Mesh22
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	9
+            Vertex	-10.006123, -15.049987, 2.720606
+            Vertex	9.993877, -15.049989, 2.720606
+            Vertex	-0.006123, -15.049988, 4.766987
+            Vertex	-10.006123, 14.950013, 2.720606
+            Vertex	9.993877, 14.950011, 2.720606
+            Vertex	-0.006123, 14.950012, 4.766987
+            Vertex	9.993877, 14.950011, 2.315142
+            Vertex	-10.006123, 14.950013, 2.315142
+            Vertex	-0.006123, 14.950012, 2.315143
+        }
+        FaceArray {
+            Number	9
+            Face	0, 2, 5
+            Face	5, 3, 0
+            Face	2, 1, 4
+            Face	4, 5, 2
+            Face	1, 2, 0
+            Face	7, 5, 8
+            Face	5, 7, 3
+            Face	4, 6, 5
+            Face	6, 8, 5
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box32
+        Position	0.049484, -15.263519, -3.028290
+        Size	0.140566, 0.151725, 3.477394
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	fuel8_L0
+    Parent	ROOT
+    Sibling	fuel3_L0
+    Child	NULL
+    XForm {
+        Position	-231.037964, -397.963959, 1.565487
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-5.288055, -1.886368, 6.236760
+        Size	12.331148, 18.593832, 15.611658
+    }
+    BoundSphere {
+        Position	-5.288055, -1.886368, 6.236760
+        Radius	14.774354
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	260.000000
+        bool	"Normal cull"	0
+        string	TXD	dockvats
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box102
+        Position	-5.191513, -8.935120, 0.159111
+        Size	8.866999, 3.880177, 3.456359
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColMesh {
+        Name	Collision_Mesh14
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	8
+            Vertex	-9.654957, -5.809755, -1.565485
+            Vertex	-0.787958, -5.809755, -1.565485
+            Vertex	-9.654957, -5.809755, -0.172668
+            Vertex	-0.787958, -5.809755, -0.172668
+            Vertex	-9.654957, -6.989910, -1.565485
+            Vertex	-0.787958, -6.989910, -1.565485
+            Vertex	-9.654957, -6.989910, 1.890874
+            Vertex	-0.787958, -6.989910, 1.890874
+        }
+        FaceArray {
+            Number	6
+            Face	3, 2, 6
+            Face	6, 7, 3
+            Face	1, 3, 7
+            Face	7, 5, 1
+            Face	2, 0, 4
+            Face	4, 6, 2
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+    ColMesh {
+        Name	Collision_Mesh15
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	24
+            Vertex	-0.833884, 2.255570, -1.565485
+            Vertex	0.877518, 2.964873, -1.565485
+            Vertex	-0.833884, 4.606735, -1.565485
+            Vertex	0.877518, 3.897431, -1.565485
+            Vertex	-0.833884, 2.540560, -1.288706
+            Vertex	-0.833884, 4.321745, -1.288706
+            Vertex	-0.833884, -8.096542, -1.565485
+            Vertex	0.877518, -7.387239, -1.565485
+            Vertex	-0.833884, -5.745377, -1.565485
+            Vertex	0.877518, -6.454680, -1.565485
+            Vertex	-0.833884, -7.811552, -1.288706
+            Vertex	-0.833884, -6.030367, -1.288706
+            Vertex	-9.742228, 4.606735, -1.565485
+            Vertex	-11.453629, 3.897431, -1.565485
+            Vertex	-9.742228, 2.255570, -1.565485
+            Vertex	-11.453629, 2.964873, -1.565485
+            Vertex	-9.742228, 4.321745, -1.288706
+            Vertex	-9.742228, 2.540559, -1.288706
+            Vertex	-9.742228, -5.745377, -1.565485
+            Vertex	-11.453629, -6.454680, -1.565485
+            Vertex	-9.742228, -8.096542, -1.565485
+            Vertex	-11.453629, -7.387239, -1.565485
+            Vertex	-9.742228, -6.030367, -1.288706
+            Vertex	-9.742228, -7.811553, -1.288706
+        }
+        FaceArray {
+            Number	16
+            Face	4, 1, 3
+            Face	3, 5, 4
+            Face	1, 4, 0
+            Face	3, 2, 5
+            Face	10, 7, 9
+            Face	9, 11, 10
+            Face	7, 10, 6
+            Face	9, 8, 11
+            Face	16, 13, 15
+            Face	15, 17, 16
+            Face	13, 16, 12
+            Face	15, 14, 17
+            Face	22, 19, 21
+            Face	21, 23, 22
+            Face	19, 22, 18
+            Face	21, 20, 23
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph01"
+        Position	-2.792587, 5.056976, 2.053222
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph02"
+        Position	-2.792587, 5.056976, 3.899909
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph03"
+        Position	-2.792587, 5.056976, 5.746597
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph04"
+        Position	-2.792587, 5.056976, 7.593287
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph05"
+        Position	-2.792587, 5.056976, 9.664505
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph06"
+        Position	-2.792587, 0.371185, 2.053222
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph07"
+        Position	-2.792587, 0.371185, 3.899909
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph08"
+        Position	-2.792587, 0.371185, 5.746597
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph09"
+        Position	-2.792587, 0.371185, 7.593287
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph10"
+        Position	-2.792587, 0.371185, 9.664505
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph11"
+        Position	-2.792587, -4.256927, 2.053222
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph12"
+        Position	-2.792587, -4.256927, 3.899909
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph13"
+        Position	-2.792587, -4.256927, 5.746597
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph14"
+        Position	-2.792587, -4.256927, 7.593287
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph15"
+        Position	-2.792587, -4.256927, 9.664505
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph16"
+        Position	-7.502640, -4.256927, 2.053222
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph17"
+        Position	-7.502640, -4.256927, 3.899909
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph18"
+        Position	-7.502640, -4.256927, 5.746597
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph19"
+        Position	-7.502640, -4.256927, 7.593287
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph20"
+        Position	-7.502640, -4.256927, 9.664505
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph21"
+        Position	-7.502640, 0.491028, 2.053222
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph22"
+        Position	-7.502640, 0.491028, 3.899909
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph23"
+        Position	-7.502640, 0.491028, 5.746597
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph24"
+        Position	-7.502640, 0.491028, 7.593287
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph25"
+        Position	-7.502640, 0.491028, 9.664505
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph26"
+        Position	-7.502640, 5.115082, 2.053222
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph27"
+        Position	-7.502640, 5.115082, 3.899909
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph28"
+        Position	-7.502640, 5.115082, 5.746597
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph29"
+        Position	-7.502640, 5.115082, 7.593287
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph30"
+        Position	-7.502640, 5.115082, 9.664505
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph31"
+        Position	-7.400101, -8.974884, 4.166406
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph32"
+        Position	-7.400101, -8.974884, 6.013096
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph33"
+        Position	-7.400101, -8.974884, 7.859783
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph34"
+        Position	-7.400101, -8.974884, 9.706470
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph35"
+        Position	-7.400101, -8.974884, 11.841668
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph36"
+        Position	-2.850723, -8.974884, 4.166406
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph37"
+        Position	-2.850723, -8.974884, 6.013096
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph38"
+        Position	-2.850723, -8.974884, 7.859783
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph39"
+        Position	-2.850723, -8.974884, 9.706470
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Mesh37- ColSph40"
+        Position	-2.850723, -8.974884, 11.841668
+        Radius	2.180761
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	"Mesh37- ColBox01"
+        Position	-5.177872, -2.013947, 5.537430
+        Size	6.031148, 13.840943, 10.932269
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColMesh {
+        Name	Collision_Mesh13
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	90
+            Vertex	0.079826, -6.976902, 5.612382
+            Vertex	0.079826, -6.597182, 5.873010
+            Vertex	0.079826, -6.517703, 5.137774
+            Vertex	0.079826, -6.332066, 5.261280
+            Vertex	0.079826, -6.077088, 5.975063
+            Vertex	0.079826, -6.067533, 5.318248
+            Vertex	-0.869098, -9.248555, 0.955072
+            Vertex	-0.869098, -9.575370, 1.090565
+            Vertex	-0.869099, -9.902185, 0.955072
+            Vertex	-0.869099, -10.037678, 0.628258
+            Vertex	-0.869099, -9.902185, 0.301444
+            Vertex	-0.869098, -9.575370, 0.165951
+            Vertex	-0.869098, -9.248555, 0.301444
+            Vertex	-0.009796, -9.243311, 0.955072
+            Vertex	0.029756, -9.569261, 1.090565
+            Vertex	0.069306, -9.895211, 0.955072
+            Vertex	0.085699, -10.030346, 0.628258
+            Vertex	0.069298, -9.895211, 0.301444
+            Vertex	0.029745, -9.569261, 0.165951
+            Vertex	0.090574, -9.216899, 0.301444
+            Vertex	0.194097, -9.500421, 1.090565
+            Vertex	0.351964, -9.790388, 0.955072
+            Vertex	0.417412, -9.910604, 0.628258
+            Vertex	0.351960, -9.790389, 0.301444
+            Vertex	0.194092, -9.500422, 0.165951
+            Vertex	0.320412, -9.357672, 1.090565
+            Vertex	0.616158, -9.501342, 0.955072
+            Vertex	0.738770, -9.560908, 0.628257
+            Vertex	0.616156, -9.501346, 0.301444
+            Vertex	0.320408, -9.357677, 0.165951
+            Vertex	0.400398, -9.170238, 1.090565
+            Vertex	0.726363, -9.202043, 0.955072
+            Vertex	0.861504, -9.215231, 0.628257
+            Vertex	0.726362, -9.202047, 0.301444
+            Vertex	0.400396, -9.170244, 0.165951
+            Vertex	0.079967, -7.916150, 0.956091
+            Vertex	0.406787, -7.916979, 1.092006
+            Vertex	0.733606, -7.916154, 0.956090
+            Vertex	0.869100, -7.914160, 0.628257
+            Vertex	0.733605, -7.912165, 0.300425
+            Vertex	0.406785, -7.911336, 0.164511
+            Vertex	0.079966, -7.912161, 0.300427
+            Vertex	0.079972, -7.729379, 1.003954
+            Vertex	0.406787, -7.791473, 1.128097
+            Vertex	0.733600, -7.729385, 1.003950
+            Vertex	0.869093, -7.579620, 0.704506
+            Vertex	0.733599, -7.429852, 0.405064
+            Vertex	0.406785, -7.367759, 0.280921
+            Vertex	0.079971, -7.429847, 0.405068
+            Vertex	0.079973, -7.580020, 1.116686
+            Vertex	0.406787, -7.680983, 1.208838
+            Vertex	0.733600, -7.580024, 1.116680
+            Vertex	0.869093, -7.336504, 0.894398
+            Vertex	0.733599, -7.092983, 0.672118
+            Vertex	0.406785, -6.992021, 0.579966
+            Vertex	0.079971, -7.092980, 0.672124
+            Vertex	0.079973, -7.229819, 5.301339
+            Vertex	0.406787, -7.341585, 5.378300
+            Vertex	0.733601, -7.229823, 5.301332
+            Vertex	0.869093, -6.960245, 5.115690
+            Vertex	0.733599, -6.690666, 4.930052
+            Vertex	0.406785, -6.578900, 4.853091
+            Vertex	0.079971, -6.690663, 4.930059
+            Vertex	0.406787, -7.072091, 5.710766
+            Vertex	0.733600, -6.976904, 5.612379
+            Vertex	0.869093, -6.747305, 5.375073
+            Vertex	0.733599, -6.517704, 5.137771
+            Vertex	0.406785, -6.422513, 5.039391
+            Vertex	0.406787, -6.652139, 5.999817
+            Vertex	0.733600, -6.597186, 5.873007
+            Vertex	0.869093, -6.464629, 5.567142
+            Vertex	0.733599, -6.332069, 5.261277
+            Vertex	0.406785, -6.277109, 5.134472
+            Vertex	0.406787, -6.079069, 6.111217
+            Vertex	0.733600, -6.077092, 5.975062
+            Vertex	0.869093, -6.072316, 5.646654
+            Vertex	0.733599, -6.067537, 5.318247
+            Vertex	0.406785, -6.065552, 5.182094
+            Vertex	0.079973, -0.921395, 5.973492
+            Vertex	0.406787, -0.918771, 6.108993
+            Vertex	0.733600, -0.921398, 5.973491
+            Vertex	0.079973, -0.496362, 5.938282
+            Vertex	0.869093, -0.545097, 5.614918
+            Vertex	0.733599, -0.593823, 5.291554
+            Vertex	0.406785, -0.614021, 5.157492
+            Vertex	0.079971, -0.599169, 5.286425
+            Vertex	0.079973, -0.048103, 5.828701
+            Vertex	0.079971, -0.297514, 5.195659
+            Vertex	0.079973, 0.358304, 5.571994
+            Vertex	0.079971, -0.005840, 5.026897
+        }
+        FaceArray {
+            Number	161
+            Face	2, 0, 3
+            Face	1, 3, 0
+            Face	3, 1, 5
+            Face	4, 5, 1
+            Face	14, 6, 7
+            Face	6, 14, 13
+            Face	15, 7, 8
+            Face	7, 15, 14
+            Face	16, 8, 9
+            Face	8, 16, 15
+            Face	17, 9, 10
+            Face	9, 17, 16
+            Face	18, 10, 11
+            Face	10, 18, 17
+            Face	19, 11, 12
+            Face	11, 19, 18
+            Face	13, 12, 6
+            Face	12, 13, 19
+            Face	20, 13, 14
+            Face	21, 14, 15
+            Face	14, 21, 20
+            Face	22, 15, 16
+            Face	15, 22, 21
+            Face	23, 16, 17
+            Face	16, 23, 22
+            Face	24, 17, 18
+            Face	17, 24, 23
+            Face	18, 19, 24
+            Face	25, 13, 20
+            Face	26, 20, 21
+            Face	20, 26, 25
+            Face	27, 21, 22
+            Face	21, 27, 26
+            Face	28, 22, 23
+            Face	22, 28, 27
+            Face	29, 23, 24
+            Face	23, 29, 28
+            Face	24, 19, 29
+            Face	30, 13, 25
+            Face	31, 25, 26
+            Face	25, 31, 30
+            Face	32, 26, 27
+            Face	26, 32, 31
+            Face	33, 27, 28
+            Face	27, 33, 32
+            Face	34, 28, 29
+            Face	28, 34, 33
+            Face	29, 19, 34
+            Face	36, 13, 30
+            Face	13, 36, 35
+            Face	37, 30, 31
+            Face	30, 37, 36
+            Face	38, 31, 32
+            Face	31, 38, 37
+            Face	39, 32, 33
+            Face	32, 39, 38
+            Face	40, 33, 34
+            Face	33, 40, 39
+            Face	41, 34, 19
+            Face	34, 41, 40
+            Face	35, 19, 13
+            Face	19, 35, 41
+            Face	43, 35, 36
+            Face	35, 43, 42
+            Face	44, 36, 37
+            Face	36, 44, 43
+            Face	45, 37, 38
+            Face	37, 45, 44
+            Face	46, 38, 39
+            Face	38, 46, 45
+            Face	47, 39, 40
+            Face	39, 47, 46
+            Face	48, 40, 41
+            Face	40, 48, 47
+            Face	42, 41, 35
+            Face	41, 42, 48
+            Face	50, 42, 43
+            Face	42, 50, 49
+            Face	51, 43, 44
+            Face	43, 51, 50
+            Face	52, 44, 45
+            Face	44, 52, 51
+            Face	53, 45, 46
+            Face	45, 53, 52
+            Face	54, 46, 47
+            Face	46, 54, 53
+            Face	55, 47, 48
+            Face	47, 55, 54
+            Face	49, 48, 42
+            Face	48, 49, 55
+            Face	57, 49, 50
+            Face	49, 57, 56
+            Face	58, 50, 51
+            Face	50, 58, 57
+            Face	59, 51, 52
+            Face	51, 59, 58
+            Face	60, 52, 53
+            Face	52, 60, 59
+            Face	61, 53, 54
+            Face	53, 61, 60
+            Face	62, 54, 55
+            Face	54, 62, 61
+            Face	56, 55, 49
+            Face	55, 56, 62
+            Face	63, 56, 57
+            Face	56, 63, 0
+            Face	64, 57, 58
+            Face	57, 64, 63
+            Face	65, 58, 59
+            Face	58, 65, 64
+            Face	66, 59, 60
+            Face	59, 66, 65
+            Face	67, 60, 61
+            Face	60, 67, 66
+            Face	2, 61, 62
+            Face	61, 2, 67
+            Face	0, 62, 56
+            Face	62, 0, 2
+            Face	68, 0, 63
+            Face	0, 68, 1
+            Face	69, 63, 64
+            Face	63, 69, 68
+            Face	70, 64, 65
+            Face	64, 70, 69
+            Face	71, 65, 66
+            Face	65, 71, 70
+            Face	72, 66, 67
+            Face	66, 72, 71
+            Face	3, 67, 2
+            Face	67, 3, 72
+            Face	73, 1, 68
+            Face	1, 73, 4
+            Face	74, 68, 69
+            Face	68, 74, 73
+            Face	75, 69, 70
+            Face	69, 75, 74
+            Face	76, 70, 71
+            Face	70, 76, 75
+            Face	77, 71, 72
+            Face	71, 77, 76
+            Face	5, 72, 3
+            Face	72, 5, 77
+            Face	79, 4, 73
+            Face	4, 79, 78
+            Face	80, 73, 74
+            Face	73, 80, 79
+            Face	82, 74, 75
+            Face	74, 82, 80
+            Face	83, 75, 76
+            Face	75, 83, 82
+            Face	84, 76, 77
+            Face	76, 84, 83
+            Face	85, 77, 5
+            Face	77, 85, 84
+            Face	78, 5, 4
+            Face	5, 78, 85
+            Face	81, 85, 78
+            Face	86, 85, 81
+            Face	85, 86, 87
+            Face	88, 87, 86
+            Face	87, 88, 89
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box05
+        Position	-5.239288, 0.389526, -0.447216
+        Size	8.902670, 12.398555, 2.236538
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	fuel3_L0
+    Parent	ROOT
+    Sibling	doc_floodlite_L0
+    Child	NULL
+    XForm {
+        Position	-72.327271, -422.957336, 19.071899
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.000000, 0.000005, 0.239805
+        Size	10.392019, 10.719410, 14.981017
+    }
+    BoundSphere {
+        Position	0.000000, 0.000005, 0.239805
+        Radius	9.600437
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	260.000000
+        bool	"Normal cull"	0
+        string	TXD	dockvats
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColMesh {
+        Name	Collision_Mesh17
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	24
+            Vertex	2.308583, 3.621511, -5.913485
+            Vertex	2.308583, 3.621511, -5.259854
+            Vertex	2.635397, 3.621511, -5.124362
+            Vertex	2.962211, 3.621511, -5.259854
+            Vertex	2.962211, 3.621511, -5.913485
+            Vertex	2.308583, 4.480814, -5.918729
+            Vertex	2.308583, 4.559915, -5.266829
+            Vertex	2.635397, 4.576308, -5.131693
+            Vertex	2.962211, 4.559907, -5.266829
+            Vertex	2.962211, 4.581183, -5.945141
+            Vertex	2.308583, 4.842574, -5.371651
+            Vertex	2.635397, 4.908022, -5.251435
+            Vertex	2.962211, 4.842570, -5.371651
+            Vertex	2.308583, 5.106768, -5.660697
+            Vertex	2.635398, 5.229380, -5.601131
+            Vertex	2.962211, 5.106765, -5.660694
+            Vertex	2.308583, 5.216973, -5.959997
+            Vertex	2.635398, 5.352113, -5.946809
+            Vertex	2.962211, 5.216971, -5.959992
+            Vertex	2.307564, 4.570576, -7.245890
+            Vertex	2.307565, 5.224216, -7.245886
+            Vertex	2.635398, 5.359710, -7.247879
+            Vertex	2.963230, 5.224215, -7.249875
+            Vertex	2.963228, 4.570575, -7.249879
+        }
+        FaceArray {
+            Number	34
+            Face	6, 0, 1
+            Face	0, 6, 5
+            Face	7, 1, 2
+            Face	1, 7, 6
+            Face	8, 2, 3
+            Face	2, 8, 7
+            Face	9, 3, 4
+            Face	3, 9, 8
+            Face	10, 5, 6
+            Face	11, 6, 7
+            Face	6, 11, 10
+            Face	12, 7, 8
+            Face	7, 12, 11
+            Face	8, 9, 12
+            Face	13, 5, 10
+            Face	14, 10, 11
+            Face	10, 14, 13
+            Face	15, 11, 12
+            Face	11, 15, 14
+            Face	12, 9, 15
+            Face	16, 5, 13
+            Face	17, 13, 14
+            Face	13, 17, 16
+            Face	18, 14, 15
+            Face	14, 18, 17
+            Face	15, 9, 18
+            Face	20, 5, 16
+            Face	5, 20, 19
+            Face	21, 16, 17
+            Face	16, 21, 20
+            Face	22, 17, 18
+            Face	17, 22, 21
+            Face	23, 18, 9
+            Face	18, 23, 22
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColMesh {
+        Name	Collision_Mesh18
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	18
+            Vertex	2.673999, -3.032354, -6.582964
+            Vertex	4.512805, -3.257742, -6.582964
+            Vertex	3.831768, -0.986005, -6.582964
+            Vertex	4.972018, -2.446085, -6.582964
+            Vertex	2.814334, -2.784312, -6.306185
+            Vertex	3.691432, -1.234047, -6.306185
+            Vertex	-2.669452, -3.013494, -6.582964
+            Vertex	-4.508257, -3.238883, -6.582964
+            Vertex	-3.827220, -0.967145, -6.582964
+            Vertex	-4.967471, -2.427226, -6.582964
+            Vertex	-2.809787, -2.765452, -6.306185
+            Vertex	-3.686885, -1.215187, -6.306185
+            Vertex	-1.159755, 3.542229, -6.582964
+            Vertex	-0.495494, 5.271612, -6.582964
+            Vertex	1.190604, 3.603776, -6.582964
+            Vertex	0.436744, 5.296023, -6.582964
+            Vertex	-0.874863, 3.549689, -6.306185
+            Vertex	0.905712, 3.596315, -6.306185
+        }
+        FaceArray {
+            Number	12
+            Face	4, 1, 3
+            Face	3, 5, 4
+            Face	1, 4, 0
+            Face	3, 2, 5
+            Face	7, 10, 9
+            Face	11, 9, 10
+            Face	10, 7, 6
+            Face	8, 9, 11
+            Face	13, 16, 15
+            Face	17, 15, 16
+            Face	16, 13, 12
+            Face	14, 15, 17
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColMesh {
+        Name	Collision_Mesh19
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	12
+            Vertex	-1.363946, -5.359698, -4.754773
+            Vertex	1.363944, -5.359700, -4.754773
+            Vertex	5.196010, 1.277629, -4.754773
+            Vertex	3.832065, 3.640052, -4.754773
+            Vertex	-3.832064, 3.640053, -4.754773
+            Vertex	-5.196008, 1.277630, -4.754773
+            Vertex	-1.363946, -5.359699, -6.613212
+            Vertex	1.363944, -5.359700, -6.613212
+            Vertex	5.196010, 1.277630, -6.613212
+            Vertex	3.832065, 3.640052, -6.613212
+            Vertex	-3.832064, 3.640053, -6.613212
+            Vertex	-5.196009, 1.277630, -6.613212
+        }
+        FaceArray {
+            Number	16
+            Face	0, 1, 2
+            Face	0, 2, 3
+            Face	0, 3, 4
+            Face	0, 4, 5
+            Face	0, 6, 7
+            Face	0, 7, 1
+            Face	1, 7, 8
+            Face	1, 8, 2
+            Face	2, 8, 9
+            Face	2, 9, 3
+            Face	3, 9, 10
+            Face	3, 10, 4
+            Face	4, 10, 11
+            Face	4, 11, 5
+            Face	5, 11, 6
+            Face	5, 6, 0
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph01"
+        Position	2.359795, 1.407257, 5.445763
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph02"
+        Position	2.359795, 1.407257, 3.724850
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph03"
+        Position	2.359795, 1.407257, 2.003937
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph04"
+        Position	2.359795, 1.407257, 0.283024
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph05"
+        Position	2.359795, 1.407257, -1.437889
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph06"
+        Position	2.359795, 1.407257, -3.180811
+        Radius	1.784551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph07"
+        Position	0.232559, -2.935547, -3.180811
+        Radius	1.784551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph08"
+        Position	0.232559, -2.935547, -1.437889
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph09"
+        Position	0.232559, -2.935547, 0.283024
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph10"
+        Position	0.232559, -2.935547, 2.003937
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph11"
+        Position	0.232559, -2.935547, 3.724850
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph12"
+        Position	0.232559, -2.935547, 5.445763
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph13"
+        Position	-2.465706, 1.154724, -3.180811
+        Radius	1.784551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph14"
+        Position	-2.465706, 1.154724, -1.437889
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph15"
+        Position	-2.465706, 1.154724, 0.283024
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph16"
+        Position	-2.465706, 1.154724, 2.003937
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph17"
+        Position	-2.465706, 1.154724, 3.724850
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColSphere {
+        Name	"Cylinder16- ColSph18"
+        Position	-2.465706, 1.154724, 5.445763
+        Radius	2.284551
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	doc_floodlite_L0
+    Parent	ROOT
+    Sibling	doc_shedwkway_L0
+    Child	NULL
+    XForm {
+        Position	-69.799438, -371.903168, 14.190414
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.000000, 0.088589, 0.000002
+        Size	3.190001, 0.817707, 28.380829
+    }
+    BoundSphere {
+        Position	0.000000, 0.088589, 0.000002
+        Radius	14.251438
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	150.000000
+        bool	"Normal cull"	0
+        string	TXD	docklight
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	"Plane08- ColBox01"
+        Position	0.084091, 0.097443, -11.902369
+        Size	0.800000, 0.800000, 4.520000
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	13
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	"Plane08- ColBox02"
+        Position	0.084091, 0.097443, -3.034386
+        Size	0.290001, 0.240561, 13.180829
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	13
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	doc_shedwkway_L0
+    Parent	ROOT
+    Sibling	trainsleeper_l0
+    Child	NULL
+    XForm {
+        Position	-98.520752, -370.245605, 2.071457
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.197757, 0.033005, -0.239212
+        Size	18.518257, 3.109344, 4.621337
+    }
+    BoundSphere {
+        Position	0.197757, 0.033005, -0.239212
+        Radius	10.009336
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	244.000000
+        bool	"Normal cull"	0
+        string	TXD	dockbit
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box109
+        Position	0.395515, 0.087677, -0.881615
+        Size	18.122740, 3.000000, 3.336530
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	trainsleeper_l0
+    Parent	ROOT
+    Sibling	train_rust_l0
+    Child	NULL
+    XForm {
+        Position	-368.953979, 613.883118, 15.106295
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.000001, -0.000010, -0.000000
+        Size	2.507725, 2.752269, 1.601748
+    }
+    BoundSphere {
+        Position	-0.000001, -0.000010, -0.000000
+        Radius	2.141800
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	45.000004
+        bool	"Normal cull"	0
+        string	TXD	trainyard
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box31
+        Position	0.000000, 0.272461, -0.094505
+        Size	1.467724, 2.192269, 1.401749
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box36
+        Position	0.000031, -0.684814, -0.688839
+        Size	1.573392, 0.778357, 0.223007
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box37
+        Position	0.000000, -0.700256, 0.502806
+        Size	2.507723, 0.286923, 0.424109
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box38
+        Position	-0.600586, -1.079285, 0.515416
+        Size	0.571454, 0.576175, 0.570916
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box39
+        Position	0.606995, -1.088928, 0.515416
+        Size	0.571454, 0.574418, 0.570916
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	train_rust_l0
+    Parent	ROOT
+    Sibling	cranesmalltop_l0
+    Child	NULL
+    XForm {
+        Position	-368.903198, 550.415222, 15.260463
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.000179, -0.041366, 0.000050
+        Size	2.454770, 18.035408, 1.627656
+    }
+    BoundSphere {
+        Position	-0.000179, -0.041366, 0.000050
+        Radius	9.278086
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	90.000000
+        bool	"Normal cull"	0
+        string	TXD	trainyard
+        bool	"Do not fade"	0
+        bool	"Draw last"	1
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box153
+        Position	-0.000397, -0.089966, 0.565477
+        Size	2.454336, 17.193859, 0.453189
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box154
+        Position	0.027069, 5.637817, -0.359656
+        Size	1.561457, 2.364870, 0.877359
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box155
+        Position	0.027069, -5.579224, -0.358810
+        Size	1.561457, 2.364870, 0.877359
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box156
+        Position	-0.005890, 0.028259, 0.182954
+        Size	1.699149, 8.146589, 0.795764
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box157
+        Position	0.683685, -8.883423, 0.526312
+        Size	0.498801, 0.351295, 0.498802
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box158
+        Position	-0.686554, -8.882141, 0.526312
+        Size	0.498801, 0.348739, 0.498802
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box34
+        Position	0.684113, 8.724976, 0.510870
+        Size	0.498801, 0.502726, 0.498802
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box35
+        Position	-0.686157, 8.724976, 0.510870
+        Size	0.498801, 0.502726, 0.498802
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColMesh {
+        Name	Collision_Mesh03
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	4
+            Vertex	1.227206, 8.589681, 0.813778
+            Vertex	-1.227130, 8.589681, 0.813778
+            Vertex	-1.227130, -8.604179, 0.813778
+            Vertex	1.227206, -8.604179, 0.813778
+        }
+        FaceArray {
+            Number	2
+            Face	2, 3, 0
+            Face	1, 2, 0
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	22
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	cranesmalltop_l0
+    Parent	ROOT
+    Sibling	doc_crane_leggs_L0
+    Child	NULL
+    XForm {
+        Position	-231.735550, 31.029877, 105.522858
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	8.265129, 0.422112, 3.939041
+        Size	40.246128, 2.800860, 11.514740
+    }
+    BoundSphere {
+        Position	8.265129, 0.422112, 3.939041
+        Radius	20.814716
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	650.000000
+        bool	"Normal cull"	0
+        string	TXD	generic
+        bool	"Do not fade"	0
+        bool	"Draw last"	1
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+}
+Component {
+    Name	doc_crane_leggs_L0
+    Parent	ROOT
+    Sibling	doc_crane_cab_L0
+    Child	NULL
+    XForm {
+        Position	-2.174744, -66.218933, 3.070788
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.000000, -0.000002, 0.131611
+        Size	7.955669, 6.670057, 8.018380
+    }
+    BoundSphere {
+        Position	0.000000, -0.000002, 0.131611
+        Radius	6.558902
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	158.000000
+        bool	"Normal cull"	0
+        string	TXD	doccrane
+        bool	"Do not fade"	0
+        bool	"Draw last"	1
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColMesh {
+        Name	Collidsion_Mesh01
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	124
+            Vertex	-3.273908, -2.806957, -2.854196
+            Vertex	-3.352108, -2.853062, -3.134776
+            Vertex	-3.273908, -2.650520, -2.854196
+            Vertex	-3.352108, -2.696625, -3.134776
+            Vertex	2.097194, -1.312702, 2.743273
+            Vertex	2.146185, -1.358808, 2.589984
+            Vertex	2.097194, -1.156266, 2.743273
+            Vertex	2.146185, -1.202371, 2.589984
+            Vertex	3.178544, -2.806957, -2.854196
+            Vertex	3.256744, -2.853063, -3.134776
+            Vertex	3.178544, -2.650521, -2.854196
+            Vertex	3.256744, -2.696625, -3.134776
+            Vertex	-2.076545, -1.312702, 2.743273
+            Vertex	-2.125535, -1.358808, 2.589984
+            Vertex	-2.076545, -1.156266, 2.743273
+            Vertex	-2.125535, -1.202371, 2.589984
+            Vertex	-3.001510, -2.935737, -3.670520
+            Vertex	2.950555, -2.935737, -3.670520
+            Vertex	-3.001511, -2.703223, -3.670520
+            Vertex	2.950555, -2.703223, -3.670520
+            Vertex	-3.397462, -2.935737, -3.206590
+            Vertex	3.365730, -2.935737, -3.206590
+            Vertex	-3.397462, -2.703223, -3.206590
+            Vertex	3.365730, -2.703223, -3.206590
+            Vertex	-3.245329, -2.953539, -3.207503
+            Vertex	-3.556371, -2.953539, -3.207503
+            Vertex	-3.245329, -2.671997, -3.207503
+            Vertex	-3.556371, -2.671997, -3.207503
+            Vertex	-2.058285, -1.376029, 2.763268
+            Vertex	-2.369327, -1.376029, 2.763268
+            Vertex	-2.058285, -1.094486, 2.763268
+            Vertex	-2.369327, -1.094486, 2.763268
+            Vertex	-2.823868, -3.335029, -3.526261
+            Vertex	-3.977834, -3.335029, -3.526261
+            Vertex	-2.823868, -2.290506, -3.526261
+            Vertex	-3.977834, -2.290506, -3.526261
+            Vertex	-2.823868, -3.335029, -3.875770
+            Vertex	-3.977834, -3.335029, -3.875770
+            Vertex	-2.823868, -2.290506, -3.875770
+            Vertex	-3.977834, -2.290506, -3.875770
+            Vertex	3.245328, -2.953541, -3.207503
+            Vertex	3.556371, -2.953541, -3.207503
+            Vertex	3.245328, -2.671999, -3.207503
+            Vertex	3.556371, -2.671999, -3.207503
+            Vertex	2.051380, -1.376030, 2.763268
+            Vertex	2.362423, -1.376030, 2.763268
+            Vertex	2.051380, -1.094488, 2.763268
+            Vertex	2.362423, -1.094488, 2.763268
+            Vertex	2.823866, -3.335031, -3.526261
+            Vertex	3.977834, -3.335031, -3.526261
+            Vertex	2.823866, -2.290508, -3.526261
+            Vertex	3.977834, -2.290508, -3.526261
+            Vertex	2.823866, -3.335031, -3.875770
+            Vertex	3.977834, -3.335031, -3.875770
+            Vertex	2.823866, -2.290508, -3.875770
+            Vertex	3.977834, -2.290508, -3.875770
+            Vertex	3.530371, -2.707731, -3.248015
+            Vertex	3.530371, 2.697527, -3.248015
+            Vertex	3.297857, 2.697527, -3.248015
+            Vertex	3.297857, -2.707731, -3.248015
+            Vertex	3.530371, -2.426914, -3.711945
+            Vertex	3.530371, 2.403077, -3.711945
+            Vertex	3.297857, 2.403077, -3.711945
+            Vertex	3.297857, -2.426914, -3.711945
+            Vertex	-3.273907, 2.806954, -2.856005
+            Vertex	-3.352107, 2.853059, -3.136585
+            Vertex	-3.273907, 2.650518, -2.856006
+            Vertex	-3.352107, 2.696622, -3.136585
+            Vertex	2.097196, 1.312698, 2.741464
+            Vertex	2.146186, 1.358804, 2.588174
+            Vertex	2.097196, 1.156262, 2.741464
+            Vertex	2.146186, 1.202367, 2.588174
+            Vertex	3.178545, 2.806954, -2.856006
+            Vertex	3.256745, 2.853059, -3.136585
+            Vertex	3.178545, 2.650517, -2.856006
+            Vertex	3.256745, 2.696622, -3.136585
+            Vertex	-2.076543, 1.312698, 2.741464
+            Vertex	-2.125534, 1.358804, 2.588174
+            Vertex	-2.076543, 1.156262, 2.741464
+            Vertex	-2.125534, 1.202367, 2.588174
+            Vertex	-3.001509, 2.935733, -3.672329
+            Vertex	2.950556, 2.935733, -3.672329
+            Vertex	-3.001509, 2.703218, -3.672329
+            Vertex	2.950556, 2.703218, -3.672329
+            Vertex	-3.397461, 2.935733, -3.208399
+            Vertex	3.365731, 2.935733, -3.208399
+            Vertex	-3.397461, 2.703218, -3.208399
+            Vertex	3.365731, 2.703218, -3.208399
+            Vertex	-3.245328, 2.953535, -3.209312
+            Vertex	-3.556370, 2.953535, -3.209312
+            Vertex	-3.245328, 2.671993, -3.209312
+            Vertex	-3.556370, 2.671993, -3.209312
+            Vertex	-2.058283, 1.376024, 2.761458
+            Vertex	-2.369325, 1.376024, 2.761458
+            Vertex	-2.058283, 1.094482, 2.761458
+            Vertex	-2.369325, 1.094482, 2.761458
+            Vertex	-2.823866, 3.335024, -3.528070
+            Vertex	-3.977833, 3.335024, -3.528070
+            Vertex	-2.823866, 2.290502, -3.528070
+            Vertex	-3.977833, 2.290502, -3.528070
+            Vertex	-2.823866, 3.335024, -3.877578
+            Vertex	-3.977833, 3.335024, -3.877578
+            Vertex	-2.823866, 2.290502, -3.877578
+            Vertex	-3.977833, 2.290502, -3.877578
+            Vertex	3.245330, 2.953537, -3.209312
+            Vertex	3.556372, 2.953537, -3.209312
+            Vertex	3.245330, 2.671995, -3.209312
+            Vertex	3.556372, 2.671995, -3.209312
+            Vertex	2.051382, 1.376026, 2.761458
+            Vertex	2.362424, 1.376026, 2.761458
+            Vertex	2.051382, 1.094484, 2.761458
+            Vertex	2.362424, 1.094484, 2.761458
+            Vertex	2.823868, 3.335027, -3.528070
+            Vertex	3.977835, 3.335027, -3.528070
+            Vertex	2.823868, 2.290504, -3.528070
+            Vertex	3.977835, 2.290504, -3.528070
+            Vertex	2.823868, 3.335027, -3.877578
+            Vertex	3.977835, 3.335027, -3.877578
+            Vertex	2.823868, 2.290504, -3.877578
+            Vertex	3.977835, 2.290504, -3.877578
+            Vertex	3.460882, 0.249155, -3.258363
+            Vertex	3.460882, 0.703292, -3.258363
+            Vertex	2.392852, 0.249155, 3.426278
+            Vertex	2.392852, 0.703292, 3.426278
+        }
+        FaceArray {
+            Number	140
+            Face	0, 1, 5
+            Face	5, 4, 0
+            Face	3, 2, 6
+            Face	6, 7, 3
+            Face	2, 0, 4
+            Face	4, 6, 2
+            Face	9, 8, 13
+            Face	12, 13, 8
+            Face	10, 11, 14
+            Face	15, 14, 11
+            Face	8, 10, 12
+            Face	14, 12, 10
+            Face	20, 21, 23
+            Face	23, 22, 20
+            Face	16, 17, 21
+            Face	21, 20, 16
+            Face	19, 18, 22
+            Face	22, 23, 19
+            Face	25, 24, 29
+            Face	28, 29, 24
+            Face	27, 25, 31
+            Face	29, 31, 25
+            Face	26, 27, 30
+            Face	31, 30, 27
+            Face	24, 26, 28
+            Face	30, 28, 26
+            Face	26, 24, 34
+            Face	32, 34, 24
+            Face	27, 26, 35
+            Face	34, 35, 26
+            Face	25, 27, 33
+            Face	35, 33, 27
+            Face	24, 25, 32
+            Face	33, 32, 25
+            Face	34, 32, 38
+            Face	36, 38, 32
+            Face	35, 34, 39
+            Face	38, 39, 34
+            Face	33, 35, 37
+            Face	39, 37, 35
+            Face	32, 33, 36
+            Face	37, 36, 33
+            Face	40, 41, 45
+            Face	45, 44, 40
+            Face	41, 43, 47
+            Face	47, 45, 41
+            Face	43, 42, 46
+            Face	46, 47, 43
+            Face	42, 40, 44
+            Face	44, 46, 42
+            Face	40, 42, 50
+            Face	50, 48, 40
+            Face	42, 43, 51
+            Face	51, 50, 42
+            Face	43, 41, 49
+            Face	49, 51, 43
+            Face	41, 40, 48
+            Face	48, 49, 41
+            Face	48, 50, 54
+            Face	54, 52, 48
+            Face	50, 51, 55
+            Face	55, 54, 50
+            Face	51, 49, 53
+            Face	53, 55, 51
+            Face	49, 48, 52
+            Face	52, 53, 49
+            Face	56, 57, 58
+            Face	58, 59, 56
+            Face	60, 61, 57
+            Face	57, 56, 60
+            Face	62, 63, 59
+            Face	59, 58, 62
+            Face	64, 69, 65
+            Face	69, 64, 68
+            Face	67, 70, 66
+            Face	70, 67, 71
+            Face	66, 68, 64
+            Face	68, 66, 70
+            Face	73, 77, 72
+            Face	76, 72, 77
+            Face	74, 78, 75
+            Face	79, 75, 78
+            Face	72, 76, 74
+            Face	78, 74, 76
+            Face	84, 87, 85
+            Face	87, 84, 86
+            Face	80, 85, 81
+            Face	85, 80, 84
+            Face	83, 86, 82
+            Face	86, 83, 87
+            Face	89, 93, 88
+            Face	92, 88, 93
+            Face	91, 95, 89
+            Face	93, 89, 95
+            Face	90, 94, 91
+            Face	95, 91, 94
+            Face	88, 92, 90
+            Face	94, 90, 92
+            Face	90, 98, 88
+            Face	96, 88, 98
+            Face	91, 99, 90
+            Face	98, 90, 99
+            Face	89, 97, 91
+            Face	99, 91, 97
+            Face	88, 96, 89
+            Face	97, 89, 96
+            Face	98, 102, 96
+            Face	100, 96, 102
+            Face	99, 103, 98
+            Face	102, 98, 103
+            Face	97, 101, 99
+            Face	103, 99, 101
+            Face	96, 100, 97
+            Face	101, 97, 100
+            Face	104, 109, 105
+            Face	109, 104, 108
+            Face	105, 111, 107
+            Face	111, 105, 109
+            Face	107, 110, 106
+            Face	110, 107, 111
+            Face	106, 108, 104
+            Face	108, 106, 110
+            Face	104, 114, 106
+            Face	114, 104, 112
+            Face	106, 115, 107
+            Face	115, 106, 114
+            Face	107, 113, 105
+            Face	113, 107, 115
+            Face	105, 112, 104
+            Face	112, 105, 113
+            Face	112, 118, 114
+            Face	118, 112, 116
+            Face	114, 119, 115
+            Face	119, 114, 118
+            Face	115, 117, 113
+            Face	117, 115, 119
+            Face	113, 116, 112
+            Face	116, 113, 117
+            Face	120, 121, 123
+            Face	123, 122, 120
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	8
+            int	"Piece Type"	0
+        }
+    }
+    ColMesh {
+        Name	Collisiohn_Mesh02
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	8
+            Vertex	2.932026, -1.984524, -0.325705
+            Vertex	2.932026, 2.017485, -0.325705
+            Vertex	2.799607, 2.017483, -0.325705
+            Vertex	2.799607, -1.984524, -0.325705
+            Vertex	3.000077, -2.100915, -0.577122
+            Vertex	3.000077, 2.054143, -0.577122
+            Vertex	2.867658, 2.054143, -0.577122
+            Vertex	2.867658, -2.100916, -0.577122
+        }
+        FaceArray {
+            Number	6
+            Face	0, 1, 2
+            Face	2, 3, 0
+            Face	4, 5, 1
+            Face	1, 0, 4
+            Face	6, 7, 3
+            Face	3, 2, 6
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	8
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collisiohn_Box01
+        Position	-0.076856, 0.238762, 3.582741
+        Size	4.731750, 2.752065, 1.116120
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	8
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	doc_crane_cab_L0
+    Parent	ROOT
+    Sibling	mak_Watertank2_l0
+    Child	NULL
+    XForm {
+        Position	-1.482605, -66.242889, 10.983677
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	12.082829, -0.000001, 4.935722
+        Size	31.359283, 3.504517, 18.891579
+    }
+    BoundSphere {
+        Position	12.082829, -0.000001, 4.935722
+        Radius	18.037619
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	251.000000
+        bool	"Normal cull"	0
+        string	TXD	doccrane
+        bool	"Do not fade"	0
+        bool	"Draw last"	1
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collisiohn_Box02
+        Position	0.014880, 0.262718, -1.447007
+        Size	6.026495, 2.308779, 2.744844
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	8
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box03
+        Position	-0.540143, 0.262718, 0.292838
+        Size	3.319537, 2.308779, 0.734847
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	8
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box04
+        Position	-0.496793, 0.262718, 2.158230
+        Size	1.461225, 1.265096, 4.161994
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	8
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	mak_Watertank2_l0
+    Parent	ROOT
+    Sibling	mak_Watertank3_l0
+    Child	NULL
+    XForm {
+        Position	-21.813049, -5.086887, -1.974930
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.000002, 0.000003, -1.222165
+        Size	5.930291, 5.930291, 11.581223
+    }
+    BoundSphere {
+        Position	0.000002, 0.000003, -1.222165
+        Radius	6.912368
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	186.000000
+        bool	"Normal cull"	0
+        string	TXD	watertower
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColSphere {
+        Name	Collision_Sphere01
+        Position	0.000002, 0.000003, 1.372734
+        Radius	2.965145
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	11
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box44
+        Position	1.658787, -2.029062, -3.905280
+        Size	0.713255, 0.881594, 6.214993
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box45
+        Position	-1.655386, -2.029062, -3.905280
+        Size	0.786844, 0.881594, 6.214993
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box46
+        Position	-1.655386, 1.932641, -3.905280
+        Size	0.786844, 0.881594, 6.214993
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box47
+        Position	1.658787, 1.932641, -3.905280
+        Size	0.713255, 0.881594, 6.214993
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	mak_Watertank3_l0
+    Parent	ROOT
+    Sibling	LOD_shedwee1_L0
+    Child	NULL
+    XForm {
+        Position	-34.022827, 11.417786, -1.974930
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.000003, 0.000002, -0.593750
+        Size	4.756537, 4.756541, 10.135159
+    }
+    BoundSphere {
+        Position	0.000003, 0.000002, -0.593750
+        Radius	6.077693
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	174.000000
+        bool	"Normal cull"	0
+        string	TXD	watertower
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box43
+        Position	-0.116852, -0.002310, -2.705487
+        Size	3.232410, 4.173275, 5.911686
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	LOD_shedwee1_L0
+    Parent	ROOT
+    Sibling	LODehouse1z_L0
+    Child	NULL
+    XForm {
+        Position	-37.157997, -385.749756, 9.524331
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.057464, -0.109034, 0.030188
+        Size	19.403458, 29.516808, 9.359780
+    }
+    BoundSphere {
+        Position	0.057464, -0.109034, 0.030188
+        Radius	18.271162
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	750.000000
+        bool	"Normal cull"	0
+        string	TXD	indust1
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+}
+Component {
+    Name	LODehouse1z_L0
+    Parent	ROOT
+    Sibling	plnt_pylon01_L0
+    Child	NULL
+    XForm {
+        Position	-76.285004, -224.136505, 3.485589
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.139058, -0.316428, -0.197264
+        Size	19.669401, 29.599766, 6.773638
+    }
+    BoundSphere {
+        Position	-0.139058, -0.316428, -0.197264
+        Radius	18.089457
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	750.000000
+        bool	"Normal cull"	0
+        string	TXD	indust1
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+}
+Component {
+    Name	plnt_pylon01_L0
+    Parent	ROOT
+    Sibling	junk_tyre_cubewee_L0
+    Child	NULL
+    XForm {
+        Position	-61.107967, 54.925400, 0.286432
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.034619, -0.025470, 13.464878
+        Size	7.427747, 13.729479, 27.194939
+    }
+    BoundSphere {
+        Position	-0.034619, -0.025470, 13.464878
+        Radius	16.360645
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	100.000000
+        bool	"Normal cull"	0
+        string	TXD	pylon
+        bool	"Do not fade"	0
+        bool	"Draw last"	1
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box01
+        Position	-0.034618, 0.068966, 2.842837
+        Size	7.427745, 6.412712, 5.950858
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+    ColBox {
+        Name	Collision_Box02
+        Position	0.000000, 0.000000, 16.440308
+        Size	5.827076, 5.154316, 21.244081
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	0
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	junk_tyre_cubewee_L0
+    Parent	ROOT
+    Sibling	junk_tyre_cubebig_L0
+    Child	NULL
+    XForm {
+        Position	-19.460667, -275.450439, 0.632505
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.324176, 0.033902, 1.360456
+        Size	2.423451, 2.423454, 1.285609
+    }
+    BoundSphere {
+        Position	-0.324176, 0.033902, 1.360456
+        Radius	1.830235
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	50.000004
+        bool	"Normal cull"	0
+        string	TXD	tyrestack
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box12
+        Position	-0.324177, 0.033905, 1.360456
+        Size	2.423450, 2.423449, 1.285609
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	23
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	junk_tyre_cubebig_L0
+    Parent	ROOT
+    Sibling	junk_tyre_cubemid_L0
+    Child	NULL
+    XForm {
+        Position	-19.460669, -277.897766, 0.632505
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.324175, 0.033902, 1.889142
+        Size	2.423450, 2.423454, 2.342982
+    }
+    BoundSphere {
+        Position	-0.324175, 0.033902, 1.889142
+        Radius	2.075802
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	50.000004
+        bool	"Normal cull"	0
+        string	TXD	tyrestack
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box16
+        Position	-0.324175, 0.033905, 1.889143
+        Size	2.423450, 2.423449, 2.342982
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	23
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	junk_tyre_cubemid_L0
+    Parent	ROOT
+    Sibling	LODkcranescale_L0
+    Child	NULL
+    XForm {
+        Position	-21.877417, -277.897766, 0.632505
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.324175, 0.033902, 1.557483
+        Size	2.423450, 2.423454, 1.679663
+    }
+    BoundSphere {
+        Position	-0.324175, 0.033902, 1.557483
+        Radius	1.908371
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	50.000000
+        bool	"Normal cull"	0
+        string	TXD	tyrestack
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColBox {
+        Name	Collision_Box15
+        Position	-0.324175, 0.033905, 1.557483
+        Size	2.423450, 2.423449, 1.679662
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	23
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	LODkcranescale_L0
+    Parent	ROOT
+    Sibling	salvs_door1_l0
+    Child	NULL
+    XForm {
+        Position	-331.498260, -158.807526, 65.959305
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	2.031814, 3.131588, 9.811351
+        Size	29.002321, 44.785095, 67.074295
+    }
+    BoundSphere {
+        Position	2.031814, 3.131588, 9.811351
+        Radius	40.269501
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	800.000000
+        bool	"Normal cull"	0
+        string	TXD	indust1
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+}
+Component {
+    Name	salvs_door1_l0
+    Parent	ROOT
+    Sibling	salvs_door2_l0
+    Child	NULL
+    XForm {
+        Position	1456.166260, -184.957535, 56.231834
+        Quaternion	0.000000, 0.000000, 0.000000, 1.000000
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	-0.000049, -0.000008, -0.000000
+        Size	3.751754, 0.812443, 2.898728
+    }
+    BoundSphere {
+        Position	-0.000049, -0.000008, -0.000000
+        Radius	2.405117
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	100.000000
+        bool	"Normal cull"	0
+        string	TXD	frankiesbase
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColMesh {
+        Name	Collision_Mesh01
+        Position	0.000000, 0.000000, 0.000000
+        VertexArray {
+            Number	4
+            Vertex	-1.875925, 0.406213, -1.449364
+            Vertex	1.875829, -0.406228, -1.449363
+            Vertex	1.875828, -0.406228, 1.449364
+            Vertex	-1.875926, 0.406214, 1.449364
+        }
+        FaceArray {
+            Number	2
+            Face	0, 1, 2
+            Face	2, 3, 0
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	22
+            int	"Piece Type"	0
+        }
+    }
+}
+Component {
+    Name	salvs_door2_l0
+    Parent	ROOT
+    Sibling	NULL
+    Child	NULL
+    XForm {
+        Position	1451.498901, -179.193848, 56.231831
+        Quaternion	0.000000, 0.000000, 0.704015, 0.710185
+        Scale	1.000000, 1.000000, 1.000000
+    }
+    BoundBox {
+        Position	0.000002, 0.000068, -0.000000
+        Size	2.982554, 0.460625, 2.898728
+    }
+    BoundSphere {
+        Position	0.000002, 0.000068, -0.000000
+        Radius	2.092273
+    }
+    Attributes {
+        ClassName	"Gta Object"
+        bool	"Is time object"	0
+        int	"Time on"	0
+        int	"Time off"	23
+        float	"LOD distance"	100.000000
+        bool	"Normal cull"	0
+        string	TXD	frankiesbase
+        bool	"Do not fade"	0
+        bool	"Draw last"	0
+        bool	Additive	0
+        bool	"Is Subway"	0
+        bool	"Ignore Lighting"	0
+        bool	"No Zbuffer write"	0
+    }
+    ColMesh {
+        Name	Collision_Mesh02
+        Position	-0.000002, 0.000039, 0.000000
+        VertexArray {
+            Number	4
+            Vertex	-1.491266, 0.230339, -1.449364
+            Vertex	1.491281, -0.230284, -1.449363
+            Vertex	1.491281, -0.230284, 1.449364
+            Vertex	-1.491267, 0.230339, 1.449364
+        }
+        FaceArray {
+            Number	2
+            Face	0, 1, 2
+            Face	2, 3, 0
+        }
+        Attributes {
+            ClassName	"Gta Collision"
+            int	"Surface Type"	22
+            int	"Piece Type"	0
+        }
+    }
+}

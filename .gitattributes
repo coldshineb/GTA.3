@@ -1,0 +1,4 @@
+assets/models/gta3_atc.img filter=lfs diff=lfs merge=lfs -text
+assets/models/gta3_dxt.img filter=lfs diff=lfs merge=lfs -text
+assets/models/gta3_pvr.img filter=lfs diff=lfs merge=lfs -text
+assets/models/gta3_unc.img filter=lfs diff=lfs merge=lfs -text
